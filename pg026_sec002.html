@@ -20,42 +20,60 @@
     <main class="w-full">
       <h1 class="sr-only" id="page-heading">Shoqëria dhe mjedisi</h1>
       <div id="content" class="container mx-auto max-w-5xl bg-white px-20 max-lg:px-10 max-sm:px-6 pt-16 pb-16 opacity-0">
-  <section data-section-type="activity_fill_in_a_table" data-section-id="pg026_sec002" class="mx-auto w-full max-w-5xl">
+  <section data-section-type="activity_fill_in_a_table" data-section-id="pg026_sec002" class="mx-auto w-full max-w-5xl" aria-labelledby="pg026_sec002-title">
+    <div class="mb-8 w-full" style="grid-column:1/-1"><div class="inline-block border-4 border-amber-400 bg-amber-50 px-6 py-4 max-sm:w-full max-sm:px-4 max-sm:py-3"><h1 id="pg026_sec002-title" class="adt-h2 font-bold text-left text-neutral-900" data-id="pg026_x802">Provoje veten</h1></div></div>
     <p class="mb-10 text-left leading-snug adt-body">
       <span data-id="pg026_n0018">2.</span>
       <span data-id="pg026_n0019">Listo tri përgjegjësi që ti ke në familje:</span>
     </p>
 
     <div class="w-full overflow-hidden border border-gray-700 bg-white">
-      <table class="w-full border-collapse table-fixed max-sm:table-auto">
+      <table class="w-full border-collapse">
         <tr class="border-b border-gray-700">
-          <th scope="col" class="p-4 text-left font-normal adt-body" data-id="pg026_n0023">Përgjegjësi në familje</th>
+          <th scope="col" colspan="2" class="p-4 text-left font-normal adt-body" data-id="pg026_n0023">Përgjegjësi në familje</th>
         </tr>
-        <tr class="border-b border-gray-700 align-top max-sm:block max-sm:p-0">
-          <th scope="row" class="w-24 p-4 text-left align-top font-normal adt-body max-sm:block max-sm:w-full max-sm:border-b max-sm:border-gray-200">
-            <label for="field1" class="block min-h-11" data-id="pg026_n0026">1.</label>
+        <tr class="border-b border-gray-700 align-top">
+          <th scope="row" class="w-12 p-4 max-sm:p-2 text-left align-middle font-normal adt-body">
+            <label for="field1" class="block" data-id="pg026_n0026">1.</label>
           </th>
-          <td class="p-4 h-32 align-top max-sm:block max-sm:h-auto">
-            <input type="text" id="field1" data-activity-item="item-1" aria-label="Përgjegjësi në familje 1." class="min-h-11 w-full rounded border border-gray-300 bg-white px-3 py-2 outline-none">
+          <td class="p-4 max-sm:p-2 align-middle">
+            <input type="text" id="field1" data-activity-item="item-1" aria-label="Përgjegjësi në familje 1." class="min-h-11 w-full rounded border-2 border-gray-500 bg-white px-3 py-2">
           </td>
         </tr>
-        <tr class="border-b border-gray-700 align-top max-sm:block max-sm:p-0">
-          <th scope="row" class="w-24 p-4 text-left align-top font-normal adt-body max-sm:block max-sm:w-full max-sm:border-b max-sm:border-gray-200">
-            <label for="field2" class="block min-h-11" data-id="pg026_n0029">2.</label>
+        <tr class="border-b border-gray-700 align-top">
+          <th scope="row" class="w-12 p-4 max-sm:p-2 text-left align-middle font-normal adt-body">
+            <label for="field2" class="block" data-id="pg026_n0029">2.</label>
           </th>
-          <td class="p-4 h-32 align-top max-sm:block max-sm:h-auto">
-            <input type="text" id="field2" data-activity-item="item-2" aria-label="Përgjegjësi në familje 2." class="min-h-11 w-full rounded border border-gray-300 bg-white px-3 py-2 outline-none">
+          <td class="p-4 max-sm:p-2 align-middle">
+            <input type="text" id="field2" data-activity-item="item-2" aria-label="Përgjegjësi në familje 2." class="min-h-11 w-full rounded border-2 border-gray-500 bg-white px-3 py-2">
           </td>
         </tr>
-        <tr class="align-top max-sm:block max-sm:p-0">
-          <th scope="row" class="w-24 p-4 text-left align-top font-normal adt-body max-sm:block max-sm:w-full max-sm:border-b max-sm:border-gray-200">
-            <label for="field3" class="block min-h-11" data-id="pg026_n0032">3.</label>
+        <tr class="align-top">
+          <th scope="row" class="w-12 p-4 max-sm:p-2 text-left align-middle font-normal adt-body">
+            <label for="field3" class="block" data-id="pg026_n0032">3.</label>
           </th>
-          <td class="p-4 h-32 align-top max-sm:block max-sm:h-auto">
-            <input type="text" id="field3" data-activity-item="item-3" aria-label="Përgjegjësi në familje 3." class="min-h-11 w-full rounded border border-gray-300 bg-white px-3 py-2 outline-none">
+          <td class="p-4 max-sm:p-2 align-middle">
+            <input type="text" id="field3" data-activity-item="item-3" aria-label="Përgjegjësi në familje 3." class="min-h-11 w-full rounded border-2 border-gray-500 bg-white px-3 py-2">
           </td>
         </tr>
       </table>
+    </div>
+
+    <div class="mt-12">
+      <div class="mb-5 flex items-start gap-4 max-sm:gap-3">
+        <div class="flex h-11 min-h-11 w-11 shrink-0 items-center justify-center rounded-full bg-blue-600 font-bold text-white"><span data-id="pg026_n0010">3.</span></div>
+        <p class="adt-body pt-1 text-left text-neutral-900"><span data-id="pg026_n0011">Formo fjali me një prej përgjegjësive të përmendura më lart.</span></p>
+      </div>
+      <div class="space-y-6">
+        <div>
+          <label for="field4" class="adt-body mb-2 block text-neutral-900" data-id="pg026_n0012">a.</label>
+          <textarea id="field4" data-activity-item="item-4" rows="2" aria-label="Fjalia a" class="min-h-11 w-full rounded border-2 border-gray-500 bg-white px-3 py-2"></textarea>
+        </div>
+        <div>
+          <label for="field5" class="adt-body mb-2 block text-neutral-900" data-id="pg026_n0014">b.</label>
+          <textarea id="field5" data-activity-item="item-5" rows="2" aria-label="Fjalia b" class="min-h-11 w-full rounded border-2 border-gray-500 bg-white px-3 py-2"></textarea>
+        </div>
+      </div>
     </div>
   </section>
 </div>
@@ -65,7 +83,7 @@
         window.activityAnswerTextIds = JSON.parse('{}');
     </script>
     <script type="text/javascript">
-        window.correctAnswers = JSON.parse('{"item-1":"","item-2":"","item-3":""}');
+        window.correctAnswers = JSON.parse('{"item-1":"","item-2":"","item-3":"","item-4":"","item-5":""}');
     </script>
     <div class="relative z-50" id="interface-container"></div>
     <div class="relative z-50" id="nav-container"></div>

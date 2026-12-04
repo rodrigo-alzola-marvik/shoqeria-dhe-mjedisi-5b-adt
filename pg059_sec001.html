@@ -10,7 +10,7 @@
          order, not a section id and not the printed page number. It drives the
          "N of M" dock counter and is re-emitted on every package, so it tracks
          the current order. Identity lives in title-id above. -->
-    <meta name="page-section-id" content="121" />
+    <meta name="page-section-id" content="122" />
     <link href="./content/tailwind_output.css" rel="stylesheet">
     <link href="./assets/libs/fontawesome/css/all.min.css" rel="stylesheet">
     <link href="./assets/fonts.css" rel="stylesheet">
@@ -19,9 +19,9 @@
 <body class="min-h-screen flex items-center justify-center">
     <main class="w-full">
       <div id="content" class="container mx-auto max-w-5xl bg-white px-16 max-lg:px-10 max-sm:px-4 py-10 opacity-0">
-  <section data-section-type="activity_fill_in_a_table" data-section-id="pg059_sec001" class="mx-auto max-w-5xl border-l-[10px] border-orange-300 pl-8 max-sm:pl-4" aria-labelledby="pg059_sec001-title">
+  <section data-section-type="activity_open_ended_answer" data-section-id="pg059_sec001" class="mx-auto max-w-5xl border-l-[10px] border-orange-300 pl-8 max-sm:pl-4" aria-labelledby="pg059_sec001-title">
     <div class="mb-8 inline-block border-4 border-orange-300 bg-amber-50 px-6 py-4 max-sm:w-full max-sm:px-4">
-      <h1 id="pg059_sec001-title" class="adt-h3 font-bold text-neutral-900" data-id="pg059_n0002">Provoje veten</h1>
+      <h1 id="pg059_sec001-title" data-id="pg059_n0002" class="adt-h2 font-bold text-left text-neutral-900">Provoje veten</h1>
     </div>
 
     <div class="mb-6 text-left leading-snug text-neutral-900">
@@ -29,34 +29,23 @@
       <span data-id="pg059_n0005">Plotësoje tabelën e prodhimeve vendore me emrat e vendit ku prodhohen këto produkte:</span>
     </div>
 
-    <div class="mb-6 overflow-x-auto">
-      <table class="min-w-[640px] w-full border-collapse border-2 border-neutral-600 bg-white">
-        <caption class="sr-only">Tabela e prodhimeve vendore me fusha për përgjigje</caption>
-        <tr>
-          <th scope="col" class="w-1/4 border border-neutral-600 px-4 py-4 text-center font-bold"><span data-id="pg059_n0009">Qumësht</span></th>
-          <th scope="col" class="w-1/4 border border-neutral-600 px-4 py-4 text-center font-bold"><span data-id="pg059_n0011">Lëngje</span></th>
-          <th scope="col" class="w-1/4 border border-neutral-600 px-4 py-4 text-center font-bold"><span data-id="pg059_n0013">Djathë</span></th>
-          <th scope="col" class="w-1/4 border border-neutral-600 px-4 py-4 text-center font-bold"><span data-id="pg059_n0015">Ajvar</span></th>
-        </tr>
-        <tr>
-          <td class="border border-neutral-600 p-3 align-middle">
-            <label for="field-1" class="sr-only">Vendi ku prodhohet Qumësht</label>
-            <input id="field-1" type="text" aria-label="Vendi ku prodhohet Qumësht" data-activity-item="item-1" class="min-h-11 w-full rounded border border-neutral-300 px-3 py-2">
-          </td>
-          <td class="border border-neutral-600 p-3 align-middle">
-            <label for="field-2" class="sr-only">Vendi ku prodhohen Lëngje</label>
-            <input id="field-2" type="text" aria-label="Vendi ku prodhohen Lëngje" data-activity-item="item-2" class="min-h-11 w-full rounded border border-neutral-300 px-3 py-2">
-          </td>
-          <td class="border border-neutral-600 p-3 align-middle">
-            <label for="field-3" class="sr-only">Vendi ku prodhohet Djathë</label>
-            <input id="field-3" type="text" aria-label="Vendi ku prodhohet Djathë" data-activity-item="item-3" class="min-h-11 w-full rounded border border-neutral-300 px-3 py-2">
-          </td>
-          <td class="border border-neutral-600 p-3 align-middle">
-            <label for="field-4" class="sr-only">Vendi ku prodhohet Ajvar</label>
-            <input id="field-4" type="text" aria-label="Vendi ku prodhohet Ajvar" data-activity-item="item-4" class="min-h-11 w-full rounded border border-neutral-300 px-3 py-2">
-          </td>
-        </tr>
-      </table>
+    <div class="mb-6 grid grid-cols-4 max-sm:grid-cols-1 border border-neutral-600 bg-white">
+      <div class="border border-neutral-600">
+        <label for="field-1" class="block border-b border-neutral-600 px-4 py-3 text-center font-bold"><span data-id="pg059_n0009">Qumësht</span></label>
+        <div class="p-3"><input id="field-1" type="text" aria-label="Vendi ku prodhohet Qumësht" data-activity-item="item-1" class="min-h-11 w-full rounded border border-neutral-500 px-3 py-2"></div>
+      </div>
+      <div class="border border-neutral-600">
+        <label for="field-2" class="block border-b border-neutral-600 px-4 py-3 text-center font-bold"><span data-id="pg059_n0011">Lëngje</span></label>
+        <div class="p-3"><input id="field-2" type="text" aria-label="Vendi ku prodhohen Lëngje" data-activity-item="item-2" class="min-h-11 w-full rounded border border-neutral-500 px-3 py-2"></div>
+      </div>
+      <div class="border border-neutral-600">
+        <label for="field-3" class="block border-b border-neutral-600 px-4 py-3 text-center font-bold"><span data-id="pg059_n0013">Djathë</span></label>
+        <div class="p-3"><input id="field-3" type="text" aria-label="Vendi ku prodhohet Djathë" data-activity-item="item-3" class="min-h-11 w-full rounded border border-neutral-500 px-3 py-2"></div>
+      </div>
+      <div class="border border-neutral-600">
+        <label for="field-4" class="block border-b border-neutral-600 px-4 py-3 text-center font-bold"><span data-id="pg059_n0015">Ajvar</span></label>
+        <div class="p-3"><input id="field-4" type="text" aria-label="Vendi ku prodhohet Ajvar" data-activity-item="item-4" class="min-h-11 w-full rounded border border-neutral-500 px-3 py-2"></div>
+      </div>
     </div>
   </section>
 </div>
@@ -64,9 +53,6 @@
 
     <script type="text/javascript">
         window.activityAnswerTextIds = JSON.parse('{}');
-    </script>
-    <script type="text/javascript">
-        window.correctAnswers = JSON.parse('{"item-1":"","item-2":"","item-3":"","item-4":""}');
     </script>
     <div class="relative z-50" id="interface-container"></div>
     <div class="relative z-50" id="nav-container"></div>

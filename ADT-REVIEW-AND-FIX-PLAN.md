@@ -41,12 +41,12 @@ If the PDF or the bundle is missing, stop and say so. Everything else is optiona
 8. **One fault, every occurrence.** When a defect comes from a repeated pattern, find every screen with that pattern and fix them all the same way.
 9. **Never generate audio or timestamps.** Record which texts changed instead.
 10. **Keep working files out of the bundle.** Screenshots, page renders, scripts, the findings register and the report live outside the bundle folder.
-11. **Keep a history.** If version control is available, save the untouched bundle as a baseline and record each logical fix as its own entry. If not, keep an untouched copy of the bundle and a running change log.
+11. **Leave version control alone.** Do not commit, stage, branch, tag, stash, push, or contact any code-hosting service, even if the bundle sits in a repository. Leave every change as an ordinary uncommitted edit to the files, so the person can see exactly which files changed and decide what to keep. Reading the repository to compare files is fine. For your own record, keep an untouched copy of the bundle as received outside the bundle folder, and a running change log beside it.
 12. **No silent gaps.** Anything you could not check, could not fix, or chose not to act on goes in the report with the reason.
 
 ## 4. Phase A: prepare
 
-1. **Baseline.** Save the bundle as received (rule 11).
+1. **Baseline.** Copy the bundle as received to a folder outside it (rule 11). This copy is what you compare against at the end.
 2. **Learn the bundle.** Read its instructions, its manifest, the reading-order file, the table of contents, the text catalogue for each language, and at least one page of each kind (content, each activity type, quiz). Note the editing rules, the identifier conventions, the activity types in use, and the checklist the bundle says to run before hand-back.
 3. **Learn the reader.** Find which activity types the runtime supports and what markup, attributes and answer-key format each expects. Note how it turns pages, loads text, and validates answers.
 4. **Render the PDF.** Produce one image per PDF page and extract the text of each page.
@@ -98,6 +98,11 @@ Use an accessibility rule engine if you have one, plus your own measurements:
 
 For every row of the screen map, put the PDF page image beside the two screenshots and answer each question. Do not sample; review every screen.
 
+**Title**
+- Does the screen open with a visible title, as its first content and its main heading?
+- Is the wording the book's own? Use the heading printed on that PDF page (lesson, section or activity heading). A screen that continues a lesson or activity whose heading is on an earlier screen repeats that heading; it must not start with no title. Never invent a title: if the PDF gives none for that content (cover, a full-page picture), record the screen as an exception and say why.
+- Is it styled like the textbook's headings: the colours, weight, banner or number badge the printed book uses for that level of heading, so the screen is recognisably a page of this book? The same level of heading looks the same on every screen. Reproduce the style with what the bundle's editing rules allow; legibility and contrast come before an exact match.
+
 **Content**
 - Is everything from the PDF region present: text, pictures, captions, every question and every item?
 - Is anything there that the PDF does not have, or anything shown twice?
@@ -138,7 +143,7 @@ Run each activity in the browser using keyboard input only.
 
 - **Repeated requests:** the same thing asked on more than one screen where the book asks it once (for example the learner's name).
 - **Split and merged content:** one printed activity split so that a part no longer makes sense alone, or several tasks crammed on one screen when the reader can only check one activity at a time.
-- **Consistency:** the same kind of screen looks and behaves the same way throughout: instruction wording, numbering, heading style, colours, button labels.
+- **Consistency:** the same kind of screen looks and behaves the same way throughout: instruction wording, numbering, title and heading style (compare the titles of all screens side by side), colours, button labels.
 - **Navigation:** the table of contents matches the book's structure and levels, every entry opens the right screen, contents pages are real links, and each quiz sits after the lesson it tests.
 - **Language:** every interface string, label and feedback message is in the book's language.
 - **Glossary and extras:** terms and simplified texts belong to this book and match its content.
@@ -173,7 +178,7 @@ Work through the register: blockers first, then majors, then minors. Group findi
 4. **Check by script.** Rerun the structural checks (B1) for the files touched.
 5. **Test in the browser.** Reload without cache. Rerun the checks from B2 to B4 that apply, at both widths. For an activity, submit a wrong and a right answer again.
 6. **Look.** Take new screenshots and view them beside the PDF page. Confirm the finding is gone and nothing nearby broke.
-7. **Record** the change in the history and in the register: what was wrong, what you did, which files changed.
+7. **Record** the change in the change log and in the register: what was wrong, what you did, which files changed. Do not commit it.
 
 If the check fails, diagnose before changing anything else, then go round again. After three failed attempts on one finding, restore the last good state, mark it "could not fix" with what you tried, and move on.
 
@@ -196,6 +201,7 @@ If the check fails, diagnose before changing anything else, then go round again.
 | Repeated request across screens | Keep it where the book has it and remove or reword the other, without leaving a screen empty |
 | Missing content | Restore it from the PDF, with new identifiers and text catalogue entries |
 | Broken characters, print leftovers | Correct the text in the page and in the text catalogue; check the read-aloud wording too |
+| Screen without a title, or a title that does not follow the book | Add the heading the PDF gives for that content (on a continuation screen, repeat the lesson or activity heading) as the first element and main heading, with a new identifier and text catalogue entry; style every title of the same level the same way, after the printed book's headings |
 | Heading structure, missing names, invalid roles, table headers | Correct the markup; do not change what is shown |
 | Feedback or interface text in the wrong language, missing or untrue | Correct or add the strings in the data file that holds them. If a string is hard-coded in compiled program code, report it |
 | Navigation or contents wrong | Correct the table of contents and reading order together with the manifest |
@@ -221,7 +227,7 @@ After the last fix:
 4. Rerun the whole-book checks in B5.
 5. Run the bundle's hand-back checklist in full.
 6. Rebuild every derived copy one last time, then test a sample of changed screens with the copies in place (nothing bypassed) to confirm the delivered bundle shows the fixes.
-7. Compare the final bundle with the baseline and confirm every difference is explained by an entry in the register. An unexplained difference is either reverted or documented.
+7. Compare the final bundle with the baseline copy and confirm every difference is explained by an entry in the register. An unexplained difference is either reverted or documented.
 8. Confirm no working files, archives or reports were left inside the bundle.
 
 Anything this pass finds goes back through the fix loop. You are done when the pass is clean or every remaining item is recorded as unfixed with a reason.
@@ -256,7 +262,9 @@ Write plainly. Every row must be understandable without opening the register.
 - Every activity has been operated by keyboard with a wrong and a right answer.
 - Every validation observation has a recorded decision.
 - Every finding is fixed and re-verified, or listed as not fixed with a reason.
+- Every screen has a visible title in the book's wording and heading style, or is listed as an exception with the reason.
 - The whole-book verification pass is clean.
 - The bundle passes its own hand-back checklist.
 - Every derived copy matches the real files, and the bundle shows the fixes when opened as delivered.
-- The report accounts for every difference between the baseline and the final bundle.
+- The report accounts for every difference between the baseline copy and the final bundle.
+- Nothing was committed or pushed: all changes are uncommitted edits in the bundle folder.

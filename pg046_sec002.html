@@ -20,7 +20,8 @@
     <main class="w-full">
       <h1 class="sr-only" id="page-heading">Shoqëria dhe mjedisi</h1>
       <div class="container mx-auto max-w-5xl bg-white px-16 max-lg:px-10 max-sm:px-5 pt-10 pb-12 opacity-0" id="content">
-  <section data-section-type="activity_fill_in_the_blank" data-section-id="pg046_sec002" class="mx-auto">
+  <section data-section-type="activity_open_ended_answer" data-section-id="pg046_sec002" class="mx-auto" aria-labelledby="pg046_sec002-title">
+    <div class="mb-8 w-full" style="grid-column:1/-1"><div class="inline-block border-4 border-amber-400 bg-amber-50 px-6 py-4 max-sm:w-full max-sm:px-4 max-sm:py-3"><h1 id="pg046_sec002-title" class="adt-h2 font-bold text-left text-neutral-900" data-id="pg046_x802">Provoje veten</h1></div></div>
     <div class="mb-6 flex items-start gap-4 max-sm:gap-3">
       <span class="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-green-600 font-bold text-white" style="background-color:#008532">
         <span data-id="pg046_n0017">2.</span>
@@ -33,7 +34,7 @@
     <div class="rounded-2xl border-2 border-gray-200 bg-gray-50 px-6 py-5 max-sm:px-4 max-sm:py-4">
       <div class="mx-auto max-w-4xl">
         <div class="mb-5">
-          <img data-id="pg046_im005" src="images/pg046_im005.png" alt="Diagram Venn me dy rrathë të mbivendosur për krahasimin e Lojërave Olimpike dhe Karnavaleve, me pjesën e mesme për të përbashkëtat." class="mx-auto block w-full h-auto max-w-4xl max-sm:max-w-full">
+          <img data-id="pg046_imx001" src="images/pg046_imx001.png" alt="Diagram i Venit me dy elipsa që priten: pjesa e majtë është për Lojërat Olimpike, pjesa e mesit për të përbashkëtat dhe pjesa e djathtë për Karnavalet." class="mx-auto block w-full h-auto max-w-xl max-sm:max-w-full">
         </div>
 
         <div class="grid grid-cols-3 gap-6 items-start max-lg:gap-4 max-sm:grid-cols-1 max-sm:gap-5">
@@ -41,24 +42,32 @@
             <label for="activity-item-1" class="mb-3 text-center adt-body font-semibold">
               <span data-id="pg046_n0020">Lojërat Olimpike</span>
             </label>
-            <textarea id="activity-item-1" data-activity-item="item-1" aria-label="Lojërat Olimpike" class="w-full min-h-32 rounded-2xl border border-gray-400 bg-white p-3 max-sm:min-h-28"></textarea>
+            <textarea id="activity-item-1" data-activity-item="item-1" aria-label="Lojërat Olimpike" class="w-full min-h-32 rounded-2xl border-2 border-gray-500 bg-white p-3 max-sm:min-h-28"></textarea>
           </div>
 
           <div class="flex flex-col items-center">
             <label for="activity-item-2" class="mb-3 text-center adt-body font-semibold">
               <span data-id="pg046_n0021">Të përbashkëtat</span>
             </label>
-            <textarea id="activity-item-2" data-activity-item="item-2" aria-label="Të përbashkëtat" class="w-full min-h-32 rounded-2xl border border-gray-400 bg-white p-3 max-sm:min-h-28"></textarea>
+            <textarea id="activity-item-2" data-activity-item="item-2" aria-label="Të përbashkëtat" class="w-full min-h-32 rounded-2xl border-2 border-gray-500 bg-white p-3 max-sm:min-h-28"></textarea>
           </div>
 
           <div class="flex flex-col items-center">
             <label for="activity-item-3" class="mb-3 text-center adt-body font-semibold">
               <span data-id="pg046_n0022">Karnavalet</span>
             </label>
-            <textarea id="activity-item-3" data-activity-item="item-3" aria-label="Karnavalet" class="w-full min-h-32 rounded-2xl border border-gray-400 bg-white p-3 max-sm:min-h-28"></textarea>
+            <textarea id="activity-item-3" data-activity-item="item-3" aria-label="Karnavalet" class="w-full min-h-32 rounded-2xl border-2 border-gray-500 bg-white p-3 max-sm:min-h-28"></textarea>
           </div>
         </div>
       </div>
+    </div>
+    <div class="mt-10">
+      <div class="mb-5 flex items-start gap-3 max-sm:gap-2">
+        <span class="adt-body shrink-0" data-id="pg046_n0008">3.</span>
+        <span class="adt-body block" data-id="pg046_n0009">Shkruaj për filmin e fundit që ke parë në TV ose në kinema.</span>
+      </div>
+      <label for="activity-item-4" class="sr-only">Shkruaj për filmin e fundit që ke parë në TV ose në kinema.</label>
+      <textarea id="activity-item-4" data-activity-item="item-4" rows="5" aria-label="Shkruaj për filmin e fundit që ke parë në TV ose në kinema." class="w-full min-h-11 rounded border-2 border-neutral-500 bg-white px-3 py-2"></textarea>
     </div>
   </section>
 </div>
@@ -66,9 +75,6 @@
 
     <script type="text/javascript">
         window.activityAnswerTextIds = JSON.parse('{}');
-    </script>
-    <script type="text/javascript">
-        window.correctAnswers = JSON.parse('{"item-1":"","item-2":"","item-3":""}');
     </script>
     <div class="relative z-50" id="interface-container"></div>
     <div class="relative z-50" id="nav-container"></div>

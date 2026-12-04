@@ -1,0 +1,8 @@
+# Source print textbook: 121 MB, over GitHub's 100 MB file limit
+*.pdf
+
+# Archives must never live inside the bundle (ADT Studio flags them on re-import)
+*.zip
+
+# Local settings
+.claude/settings.local.json

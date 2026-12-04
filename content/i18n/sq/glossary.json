@@ -1,0 +1,2145 @@
+{
+  "ajër": {
+    "word": "ajër",
+    "definition": "Përzierja e gazeve që e thithim për të jetuar.",
+    "variations": [
+      "ajri",
+      "ajrit"
+    ],
+    "emoji": "💨🌬️",
+    "id": "gl001"
+  },
+  "ajvar": {
+    "word": "ajvar",
+    "definition": "ushqim i përgatitur zakonisht nga specat e kuq.",
+    "variations": [
+      "ajvar",
+      "ajvari",
+      "ajvarit"
+    ],
+    "emoji": "🫑🥣",
+    "id": "gl002"
+  },
+  "aktor": {
+    "word": "aktor",
+    "definition": "Njeri që luan një rol në film, teatër ose shfaqje.",
+    "variations": [
+      "aktori",
+      "aktorë",
+      "aktorët"
+    ],
+    "emoji": "🎭🎬",
+    "id": "gl003"
+  },
+  "ambalazh": {
+    "word": "ambalazh",
+    "definition": "mbështjellësi ose kutia e një produkti.",
+    "variations": [
+      "ambalazh",
+      "ambalazhi"
+    ],
+    "emoji": "📦🏷️",
+    "id": "gl004"
+  },
+  "ambulancë": {
+    "word": "ambulancë",
+    "definition": "Vend ku mjekët dhe infermierët japin ndihmë shëndetësore.",
+    "variations": [
+      "ambulancë",
+      "ambulancën"
+    ],
+    "emoji": "🏥🚑",
+    "id": "gl005"
+  },
+  "amendament": {
+    "word": "amendament",
+    "definition": "Ndryshim ose shtesë që i bëhet një ligji ose dokumenti zyrtar.",
+    "variations": [
+      "amendament",
+      "amendamente",
+      "amendamentet"
+    ],
+    "emoji": "✏️📄",
+    "id": "gl006"
+  },
+  "angazhim": {
+    "word": "angazhim",
+    "definition": "Përfshirje me dëshirë në një punë ose aktivitet për të arritur një qëllim.",
+    "variations": [
+      "angazhimi",
+      "angazhime",
+      "angazhohem",
+      "angazhohen"
+    ],
+    "emoji": "🤝💪",
+    "id": "gl007"
+  },
+  "argjendar": {
+    "word": "argjendar",
+    "definition": "Mjeshtër që punon stoli ose sende prej ari dhe argjendi.",
+    "variations": [
+      "argjendari",
+      "argjendarë",
+      "argjendarët"
+    ],
+    "emoji": "💍✨",
+    "id": "gl008"
+  },
+  "argjilë": {
+    "word": "argjilë",
+    "definition": "lloj dheu i butë që përdoret për të bërë enë dhe objekte të ndryshme.",
+    "variations": [
+      "argjilë",
+      "argjila"
+    ],
+    "emoji": "🟤🏺",
+    "id": "gl009"
+  },
+  "argument": {
+    "word": "argument",
+    "definition": "Arsye ose shpjegim që përdoret për të mbështetur një mendim.",
+    "variations": [
+      "argument",
+      "argumente",
+      "argumentet"
+    ],
+    "emoji": "💬🧠",
+    "id": "gl010"
+  },
+  "arkeologjik": {
+    "word": "arkeologjik",
+    "definition": "që lidhet me studimin e jetës së njerëzve të lashtë përmes objekteve dhe gjurmëve.",
+    "variations": [
+      "arkeologjik",
+      "arkeologjike"
+    ],
+    "emoji": "🏺🔎",
+    "id": "gl011"
+  },
+  "arsim": {
+    "word": "arsim",
+    "definition": "Arsimi është mësimi dhe edukimi që merr njeriu në shkollë dhe në jetë.",
+    "variations": [
+      "arsim",
+      "arsimi"
+    ],
+    "emoji": "📚🎓",
+    "id": "gl012"
+  },
+  "artizanat": {
+    "word": "artizanat",
+    "definition": "Punë ose prodhim i bërë me dorë, shpesh sipas traditës.",
+    "variations": [
+      "artizanat",
+      "artizanate",
+      "artizanateve"
+    ],
+    "emoji": "🧵🪡🎨",
+    "id": "gl013"
+  },
+  "atraksion": {
+    "word": "atraksion",
+    "definition": "Diçka interesante që tërheq vizitorë dhe turistë.",
+    "variations": [
+      "atraksioni",
+      "atraksione",
+      "atraksionet"
+    ],
+    "emoji": "📍🤩",
+    "id": "gl014"
+  },
+  "baktere": {
+    "word": "baktere",
+    "definition": "Qenie shumë të vogla që disa herë shkaktojnë sëmundje.",
+    "variations": [
+      "bakter",
+      "bakteret"
+    ],
+    "emoji": "🔬🦠",
+    "id": "gl015"
+  },
+  "barazi": {
+    "word": "barazi",
+    "definition": "Gjendje kur të gjithë trajtohen njësoj dhe me drejtësi.",
+    "variations": [
+      "barazi",
+      "barazia"
+    ],
+    "emoji": "⚖️🤝",
+    "id": "gl016"
+  },
+  "barazi gjinore": {
+    "word": "barazi gjinore",
+    "definition": "Kur vajzat, gratë, djemtë dhe burrat kanë të njëjtat të drejta dhe mundësi.",
+    "variations": [
+      "barazi gjinore",
+      "barazia gjinore"
+    ],
+    "emoji": "♀️♂️⚖️",
+    "id": "gl017"
+  },
+  "bashkëjetesë": {
+    "word": "bashkëjetesë",
+    "definition": "Jeta së bashku e njerëzve ose grupeve të ndryshme me respekt dhe paqe.",
+    "variations": [
+      "bashkëjetesa",
+      "bashkëjetojnë"
+    ],
+    "emoji": "🤝🏘️",
+    "id": "gl018"
+  },
+  "bashkëpunim": {
+    "word": "bashkëpunim",
+    "definition": "Punë e përbashkët me të tjerët për të arritur një qëllim.",
+    "variations": [
+      "bashkëpunim",
+      "bashkëpunimi",
+      "bashkëpunoni"
+    ],
+    "emoji": "🤝🧩",
+    "id": "gl019"
+  },
+  "biomateriale": {
+    "word": "biomateriale",
+    "definition": "Materiale organike që vijnë nga natyra, si mbetjet ushqimore ose pjesë bimësh.",
+    "variations": [
+      "biomaterialet",
+      "biomaterialeve",
+      "materiale organike"
+    ],
+    "emoji": "🍃🥦",
+    "id": "gl020"
+  },
+  "bjeshkë": {
+    "word": "bjeshkë",
+    "definition": "Mal i lartë, shpesh me kullota dhe natyrë të pasur.",
+    "variations": [
+      "bjeshka",
+      "bjeshkët"
+    ],
+    "emoji": "🏔️🌲",
+    "id": "gl021"
+  },
+  "burim": {
+    "word": "burim",
+    "definition": "Vendi ose materiali prej nga merret një informacion, një foto ose diçka tjetër.",
+    "variations": [
+      "burim",
+      "burime",
+      "burimet"
+    ],
+    "emoji": "📚🔎",
+    "id": "gl022"
+  },
+  "burime gjeotermale": {
+    "word": "burime gjeotermale",
+    "definition": "Ujëra të ngrohta minerale nga nëntoka, që përdoren edhe për shërim.",
+    "variations": [
+      "burime gjeotermale",
+      "burimet gjeotermale"
+    ],
+    "emoji": "♨️💧",
+    "id": "gl023"
+  },
+  "burime natyrore": {
+    "word": "burime natyrore",
+    "definition": "Pasuritë që na i jep natyra, si uji, pyjet, toka dhe ajri.",
+    "variations": [
+      "burim natyror",
+      "burimeve natyrore",
+      "burimet natyrore"
+    ],
+    "emoji": "💧🌲⛰️",
+    "id": "gl024"
+  },
+  "burime të pashtershme": {
+    "word": "burime të pashtershme",
+    "definition": "Burime natyrore që nuk harxhohen lehtë, si era dhe dielli.",
+    "variations": [
+      "burime të pashtershme",
+      "burimi i pashtershëm",
+      "burimet e pashtershme"
+    ],
+    "emoji": "☀️🌬️",
+    "id": "gl025"
+  },
+  "çmim": {
+    "word": "çmim",
+    "definition": "Vlerësim që i jepet dikujt për punë ose arritje të mira.",
+    "variations": [
+      "çmime",
+      "çmimi",
+      "çmimet"
+    ],
+    "emoji": "🏆🥇",
+    "id": "gl026"
+  },
+  "demokratik": {
+    "word": "demokratik",
+    "definition": "Që lidhet me demokracinë, ku njerëzit kanë të drejta dhe marrin pjesë në vendime.",
+    "variations": [
+      "demokratike",
+      "demokratikë",
+      "demokraci"
+    ],
+    "emoji": "🗳️⚖️",
+    "id": "gl027"
+  },
+  "dënim": {
+    "word": "dënim",
+    "definition": "Dënimi është masa që merret ndaj dikujt që ka shkelur ligjin.",
+    "variations": [
+      "dënim",
+      "dënime",
+      "dënimet"
+    ],
+    "emoji": "⛔⚖️",
+    "id": "gl028"
+  },
+  "deputet": {
+    "word": "deputet",
+    "definition": "Person i zgjedhur në parlament për të përfaqësuar qytetarët.",
+    "variations": [
+      "deputeti",
+      "deputetë",
+      "deputetët"
+    ],
+    "emoji": "🏛️👤",
+    "id": "gl029"
+  },
+  "diasporë": {
+    "word": "diasporë",
+    "definition": "Njerëzit e një vendi që jetojnë jashtë atdheut të tyre.",
+    "variations": [
+      "diaspora"
+    ],
+    "emoji": "✈️🌍🏠",
+    "id": "gl030"
+  },
+  "diskriminim": {
+    "word": "diskriminim",
+    "definition": "Trajtim i padrejtë i një personi ose grupi sepse është ndryshe.",
+    "variations": [
+      "diskriminim",
+      "diskriminimi",
+      "diskriminimit"
+    ],
+    "emoji": "🚫⚠️",
+    "id": "gl031"
+  },
+  "djathë": {
+    "word": "djathë",
+    "definition": "ushqim që bëhet nga qumështi.",
+    "variations": [
+      "djathë",
+      "djathi",
+      "djathit"
+    ],
+    "emoji": "🧀🥛",
+    "id": "gl032"
+  },
+  "drithëra": {
+    "word": "drithëra",
+    "definition": "Bimë që rriten në ara dhe përdoren për ushqim, si gruri dhe misri.",
+    "variations": [
+      "drithëra",
+      "drithërat"
+    ],
+    "emoji": "🌾🍞",
+    "id": "gl033"
+  },
+  "e drejtë": {
+    "word": "e drejtë",
+    "definition": "Diçka që i takon çdo njeriu dhe që duhet t’i njihet e mbrohet.",
+    "variations": [
+      "e drejtë",
+      "të drejta",
+      "të drejtave"
+    ],
+    "emoji": "⚖️🙋",
+    "id": "gl034"
+  },
+  "ekonomik": {
+    "word": "ekonomik",
+    "definition": "Që kushton pak ose ndihmon të kursejmë para dhe mjete.",
+    "variations": [
+      "ekonomike",
+      "më ekonomik"
+    ],
+    "emoji": "💰📉",
+    "id": "gl035"
+  },
+  "ekosistem": {
+    "word": "ekosistem",
+    "definition": "Lidhja mes bimëve, kafshëve, tokës, ujit dhe ajrit në natyrë.",
+    "variations": [
+      "ekosistem",
+      "ekosistemi",
+      "ekosistemit"
+    ],
+    "emoji": "🌿🐦🌍",
+    "id": "gl036"
+  },
+  "ekspozitë": {
+    "word": "ekspozitë",
+    "definition": "Vend ose ngjarje ku paraqiten punime arti ose sende të rëndësishme për t’u parë nga të tjerët.",
+    "variations": [
+      "ekspozita",
+      "ekspozitae",
+      "ekspozitat"
+    ],
+    "emoji": "🖼️🏛️",
+    "id": "gl037"
+  },
+  "energji elektrike": {
+    "word": "energji elektrike",
+    "definition": "Forcë që përdoret për drita, pajisje dhe makina elektrike.",
+    "variations": [
+      "energji elektrike",
+      "energjia elektrike",
+      "energjisë elektrike"
+    ],
+    "emoji": "⚡💡",
+    "id": "gl038"
+  },
+  "epidemi": {
+    "word": "epidemi",
+    "definition": "Sëmundje ngjitëse që përhapet shpejt te shumë njerëz në një vend.",
+    "variations": [
+      "epidemie",
+      "epidemive"
+    ],
+    "emoji": "🦠📈",
+    "id": "gl039"
+  },
+  "etnik": {
+    "word": "etnik",
+    "definition": "Që lidhet me prejardhjen, gjuhën dhe kulturën e një populli ose grupi.",
+    "variations": [
+      "etnike",
+      "etnike",
+      "etnikeve"
+    ],
+    "emoji": "🧑‍🤝‍🧑🌐",
+    "id": "gl040"
+  },
+  "etnologjik": {
+    "word": "etnologjik",
+    "definition": "që lidhet me jetën, zakonet dhe kulturën e popullit.",
+    "variations": [
+      "etnologjik",
+      "etnologjike"
+    ],
+    "emoji": "👥🏡",
+    "id": "gl041"
+  },
+  "fabrikë": {
+    "word": "fabrikë",
+    "definition": "vend i madh ku prodhohen sende ose ushqime me makineri dhe punëtorë.",
+    "variations": [
+      "fabrikë",
+      "fabrika",
+      "fabrikat"
+    ],
+    "emoji": "🏭⚙️",
+    "id": "gl042"
+  },
+  "familje": {
+    "word": "familje",
+    "definition": "Grup njerëzish që jetojnë së bashku ose janë të lidhur me njëri-tjetrin me dashuri dhe kujdes.",
+    "variations": [
+      "familje",
+      "familja",
+      "familjes",
+      "familjet"
+    ],
+    "emoji": "👨‍👩‍👧‍👦🏠",
+    "id": "gl043"
+  },
+  "festival": {
+    "word": "festival",
+    "definition": "Ngjarje e organizuar ku paraqiten filma, muzikë, art ose veprimtari të tjera para shumë njerëzve.",
+    "variations": [
+      "festivali",
+      "festivale",
+      "festivalet"
+    ],
+    "emoji": "🎉🎬",
+    "id": "gl044"
+  },
+  "fidan": {
+    "word": "fidan",
+    "definition": "Dru i vogël që mbillet për t’u rritur.",
+    "variations": [
+      "fidan",
+      "fidani",
+      "fidanë",
+      "fidanët"
+    ],
+    "emoji": "🌱🌳",
+    "id": "gl045"
+  },
+  "fotografi": {
+    "word": "fotografi",
+    "definition": "Pamje e bërë me aparat ose telefon që ruan një çast.",
+    "variations": [
+      "fotografi",
+      "fotografië",
+      "fotografitë",
+      "fotografive"
+    ],
+    "emoji": "📷🖼️",
+    "id": "gl046"
+  },
+  "fqinj": {
+    "word": "fqinj",
+    "definition": "Shtet ose person që gjendet afër një shteti ose vendi tjetër.",
+    "variations": [
+      "fqinjë",
+      "fqinjët"
+    ],
+    "emoji": "🏠🌍",
+    "id": "gl047"
+  },
+  "grep": {
+    "word": "grep",
+    "definition": "Vegël e vogël që përdoret për të thurur me fije.",
+    "variations": [
+      "grepi"
+    ],
+    "emoji": "🧶🪡",
+    "id": "gl048"
+  },
+  "grumbullim": {
+    "word": "grumbullim",
+    "definition": "Mbledhja e gjërave në një vend.",
+    "variations": [
+      "grumbullimi",
+      "grumbulloj",
+      "grumbullohen"
+    ],
+    "emoji": "📦🗂️",
+    "id": "gl049"
+  },
+  "higjienë": {
+    "word": "higjienë",
+    "definition": "Kujdes për pastërtinë e trupit dhe të mjedisit për të ruajtur shëndetin.",
+    "variations": [
+      "higjienë",
+      "higjiena",
+      "higjienës"
+    ],
+    "emoji": "🧼🫧",
+    "id": "gl050"
+  },
+  "hise": {
+    "word": "hise",
+    "definition": "Hise është pjesa që i takon secilit kur ndahet një pasuri ose një e tërë.",
+    "variations": [
+      "hise",
+      "hisa"
+    ],
+    "emoji": "🧩📦",
+    "id": "gl051"
+  },
+  "historik": {
+    "word": "historik",
+    "definition": "që lidhet me historinë ose me ngjarje të së kaluarës.",
+    "variations": [
+      "historik",
+      "historike",
+      "historinë"
+    ],
+    "emoji": "📚⏳",
+    "id": "gl052"
+  },
+  "i paanshëm": {
+    "word": "i paanshëm",
+    "definition": "Që nuk mban anën e askujt dhe vepron me drejtësi.",
+    "variations": [
+      "e paanshme",
+      "të paanshëm",
+      "paanshmëri"
+    ],
+    "emoji": "⚖️🤍",
+    "id": "gl053"
+  },
+  "i pavarur": {
+    "word": "i pavarur",
+    "definition": "Që është i lirë dhe nuk varet nga një shtet ose person tjetër.",
+    "variations": [
+      "pavarur",
+      "pavarësia"
+    ],
+    "emoji": "🕊️🚩",
+    "id": "gl054"
+  },
+  "identitet": {
+    "word": "identitet",
+    "definition": "Ajo që e bën një person, grup ose vend të veçantë nga të tjerët.",
+    "variations": [
+      "identiteti"
+    ],
+    "emoji": "🪪✨",
+    "id": "gl055"
+  },
+  "imunitet": {
+    "word": "imunitet",
+    "definition": "Mbrojtja natyrore e trupit kundër sëmundjeve.",
+    "variations": [
+      "imunitetin"
+    ],
+    "emoji": "🛡️💪",
+    "id": "gl056"
+  },
+  "infektiv": {
+    "word": "infektiv",
+    "definition": "Që lidhet me sëmundje që përhapen nga mikrobet.",
+    "variations": [
+      "infektive",
+      "sëmundje infektive"
+    ],
+    "emoji": "🦠⚠️",
+    "id": "gl057"
+  },
+  "institucion": {
+    "word": "institucion",
+    "definition": "Vend ose organizatë që kryen një shërbim për njerëzit, si shkolla, spitali ose bashkia.",
+    "variations": [
+      "institucione",
+      "institucioni",
+      "institucionet"
+    ],
+    "emoji": "🏢📋",
+    "id": "gl058"
+  },
+  "izolim": {
+    "word": "izolim",
+    "definition": "Qëndrim i ndarë nga të tjerët për të mos e përhapur sëmundjen.",
+    "variations": [
+      "izolim",
+      "izolimi",
+      "izolimit"
+    ],
+    "emoji": "🏠🚪",
+    "id": "gl059"
+  },
+  "kandidat": {
+    "word": "kandidat",
+    "definition": "Personi që propozohet për t’u zgjedhur në një detyrë ose rol.",
+    "variations": [
+      "kandidati",
+      "kandidate",
+      "kandidatët",
+      "kandidatë"
+    ],
+    "emoji": "🙋📌",
+    "id": "gl060"
+  },
+  "kanion": {
+    "word": "kanion",
+    "definition": "Luginë shumë e thellë me mure të larta shkëmbore.",
+    "variations": [
+      "kanion",
+      "kanioni",
+      "kanione"
+    ],
+    "emoji": "🏞️🪨",
+    "id": "gl061"
+  },
+  "Kanun": {
+    "word": "Kanun",
+    "definition": "Kanuni është një tërësi rregullash të vjetra, të pashkruara, që janë përdorur dikur për të rregulluar jetën shoqërore.",
+    "variations": [
+      "Kanun",
+      "Kanuni"
+    ],
+    "emoji": "📜🕰️",
+    "id": "gl062"
+  },
+  "karnaval": {
+    "word": "karnaval",
+    "definition": "Festë popullore ku njerëzit vishen me kostume, vendosin maska dhe parakalojnë duke kënduar e vallëzuar.",
+    "variations": [
+      "karnavali",
+      "karnavale",
+      "karnavalet"
+    ],
+    "emoji": "🎭🥳🎉",
+    "id": "gl063"
+  },
+  "kartelë": {
+    "word": "kartelë",
+    "definition": "Fletë ose dokument ku shënohen të dhëna të rëndësishme, si vaksinat e marra.",
+    "variations": [
+      "kartela",
+      "kartelën"
+    ],
+    "emoji": "📄🗂️",
+    "id": "gl064"
+  },
+  "këshilli i klasës": {
+    "word": "këshilli i klasës",
+    "definition": "Grup nxënësish që përfaqëson klasën dhe ndihmon për zgjidhjen e çështjeve të saj.",
+    "variations": [
+      "këshill i klasës",
+      "këshillin e klasës",
+      "këshilli"
+    ],
+    "emoji": "🏫👥",
+    "id": "gl065"
+  },
+  "kinema": {
+    "word": "kinema",
+    "definition": "Vend ose art ku shikohen dhe krijohen filma.",
+    "variations": [
+      "kinemaja",
+      "kinemasë",
+      "kinematë"
+    ],
+    "emoji": "🎥🍿",
+    "id": "gl066"
+  },
+  "komunë": {
+    "word": "komunë",
+    "definition": "Njësi vendore ku organizohen shërbime dhe merren vendime për qytetarët e një zone.",
+    "variations": [
+      "komuna",
+      "komunës",
+      "komunat"
+    ],
+    "emoji": "🏘️🏛️",
+    "id": "gl067"
+  },
+  "komunitet": {
+    "word": "komunitet",
+    "definition": "Grup njerëzish që jetojnë ose veprojnë bashkë në një vend.",
+    "variations": [
+      "komuniteti",
+      "komunitetin",
+      "komunitete"
+    ],
+    "emoji": "👨‍👩‍👧‍👦🏘️",
+    "id": "gl068"
+  },
+  "konflikt": {
+    "word": "konflikt",
+    "definition": "Konflikti është përplasje ose grindje mes njerëzve a grupeve.",
+    "variations": [
+      "konflikt",
+      "konflikte",
+      "konfliktet"
+    ],
+    "emoji": "⚡😠",
+    "id": "gl069"
+  },
+  "konservuar": {
+    "word": "konservuar",
+    "definition": "ruajtur me kujdes që të mos dëmtohet ose prishet.",
+    "variations": [
+      "konservuar",
+      "konservon",
+      "konservim"
+    ],
+    "emoji": "🛡️🏺",
+    "id": "gl070"
+  },
+  "kontribut": {
+    "word": "kontribut",
+    "definition": "Ndihma ose pjesa që jep dikush për një punë ose vendim.",
+    "variations": [
+      "kontribut",
+      "kontributi"
+    ],
+    "emoji": "🫶➕",
+    "id": "gl071"
+  },
+  "kryeministër": {
+    "word": "kryeministër",
+    "definition": "Personi që drejton qeverinë e një vendi.",
+    "variations": [
+      "kryeministri",
+      "kryeministre",
+      "kryeministrit"
+    ],
+    "emoji": "👔🏛️",
+    "id": "gl072"
+  },
+  "kryetar": {
+    "word": "kryetar",
+    "definition": "Personi që drejton një grup, një klasë ose një institucion dhe ndihmon në marrjen e vendimeve.",
+    "variations": [
+      "kryetari",
+      "kryetare",
+      "kryetarë",
+      "kryetarin"
+    ],
+    "emoji": "👤🪑",
+    "id": "gl073"
+  },
+  "kufi": {
+    "word": "kufi",
+    "definition": "Vija që ndan një shtet nga një shtet tjetër.",
+    "variations": [
+      "kufij",
+      "kufiri",
+      "kufitare"
+    ],
+    "emoji": "🗺️🚧",
+    "id": "gl074"
+  },
+  "kulinari": {
+    "word": "kulinari",
+    "definition": "gjithçka që lidhet me gatimin dhe ushqimet.",
+    "variations": [
+      "kulinari",
+      "kulinarik",
+      "kulinarike"
+    ],
+    "emoji": "🍲👨‍🍳",
+    "id": "gl075"
+  },
+  "kultivim": {
+    "word": "kultivim",
+    "definition": "rritje dhe kujdes për bimë ose produkte bujqësore.",
+    "variations": [
+      "kultivim",
+      "kultivimin"
+    ],
+    "emoji": "🌱🚜",
+    "id": "gl076"
+  },
+  "kulturë": {
+    "word": "kulturë",
+    "definition": "Mënyra e jetesës së një populli, si gjuha, zakonet, veshjet, ushqimi dhe arti.",
+    "variations": [
+      "kultura",
+      "kulturore",
+      "kulturore"
+    ],
+    "emoji": "🎭🌺",
+    "id": "gl077"
+  },
+  "kushtetutë": {
+    "word": "kushtetutë",
+    "definition": "Ligji më i lartë i një shteti, që tregon rregullat kryesore të tij.",
+    "variations": [
+      "kushtetutë",
+      "kushtetuta",
+      "kushtetutës"
+    ],
+    "emoji": "📜⚖️",
+    "id": "gl078"
+  },
+  "kuvend": {
+    "word": "kuvend",
+    "definition": "Institucion ku mblidhen përfaqësuesit për të marrë vendime dhe për të bërë ligje.",
+    "variations": [
+      "kuvend",
+      "kuvendi",
+      "kuvendit"
+    ],
+    "emoji": "🏛️🗳️",
+    "id": "gl079"
+  },
+  "kuvendi i komunës": {
+    "word": "kuvendi i komunës",
+    "definition": "Grup përfaqësuesish në komunë që diskuton dhe merr vendime për vendin.",
+    "variations": [
+      "kuvendi komunal",
+      "kuvendi",
+      "kuvendit të komunës"
+    ],
+    "emoji": "🏛️🗣️",
+    "id": "gl080"
+  },
+  "ligj": {
+    "word": "ligj",
+    "definition": "Rregull zyrtar që duhet të zbatohet nga të gjithë.",
+    "variations": [
+      "ligj",
+      "ligji",
+      "ligje",
+      "ligjet"
+    ],
+    "emoji": "📘⚖️",
+    "id": "gl081"
+  },
+  "liri": {
+    "word": "liri",
+    "definition": "Mundësia për të menduar, folur ose vepruar pa pengesë të padrejtë.",
+    "variations": [
+      "liri",
+      "liritë"
+    ],
+    "emoji": "🕊️🌤️",
+    "id": "gl082"
+  },
+  "manifestim": {
+    "word": "manifestim",
+    "definition": "Veprimtari e organizuar ku njerëzit mblidhen për të festuar ose për të paraqitur diçka.",
+    "variations": [
+      "manifestimi",
+      "manifestime",
+      "manifestimet"
+    ],
+    "emoji": "🎊📣",
+    "id": "gl083"
+  },
+  "marrëdhënie": {
+    "word": "marrëdhënie",
+    "definition": "Mënyra si sillen dhe lidhen njerëzit me njëri-tjetrin.",
+    "variations": [
+      "marrëdhënie",
+      "marrëdhëniet"
+    ],
+    "emoji": "🤝👨‍👩‍👧",
+    "id": "gl084"
+  },
+  "maskë": {
+    "word": "maskë",
+    "definition": "Mbulesë për fytyrën që përdoret në festa, lojëra ose shfaqje.",
+    "variations": [
+      "maska",
+      "maskat"
+    ],
+    "emoji": "🎭😷",
+    "id": "gl085"
+  },
+  "mbeturina": {
+    "word": "mbeturina",
+    "definition": "Gjërat që hidhen sepse nuk duhen më ose kanë mbetur pas përdorimit.",
+    "variations": [
+      "mbeturinat",
+      "mbeturinave",
+      "mbetje",
+      "mbetjet"
+    ],
+    "emoji": "🗑️♻️",
+    "id": "gl086"
+  },
+  "mbledhje": {
+    "word": "mbledhje",
+    "definition": "Takim ku njerëzit flasin dhe vendosin për çështje të përbashkëta.",
+    "variations": [
+      "mbledhja",
+      "mbledhjen",
+      "mbledhjet"
+    ],
+    "emoji": "🗣️👥",
+    "id": "gl087"
+  },
+  "mbrojtje": {
+    "word": "mbrojtje",
+    "definition": "Kujdesi dhe veprimet që bëjmë për të ruajtur diçka nga dëmtimi.",
+    "variations": [
+      "mbrojtja",
+      "mbrojtjen",
+      "mbroj",
+      "mbrojtur"
+    ],
+    "emoji": "🛡️🌱",
+    "id": "gl088"
+  },
+  "mësit": {
+    "word": "mësit",
+    "definition": "Mësiti është personi që ndihmonte në lidhjen e një martese mes familjeve.",
+    "variations": [
+      "mësit",
+      "mësiti"
+    ],
+    "emoji": "💬💍",
+    "id": "gl089"
+  },
+  "migrant": {
+    "word": "migrant",
+    "definition": "Migrant është njeriu që largohet nga vendi i tij për të jetuar në një vend tjetër.",
+    "variations": [
+      "migrant",
+      "migrantë",
+      "migrantët"
+    ],
+    "emoji": "🧳🌎",
+    "id": "gl090"
+  },
+  "mineral": {
+    "word": "mineral",
+    "definition": "Lëndë natyrore që nxirret nga toka dhe përdoret nga njeriu.",
+    "variations": [
+      "mineral",
+      "minerali",
+      "minerale",
+      "mineralet"
+    ],
+    "emoji": "🪨⛏️",
+    "id": "gl091"
+  },
+  "minierë": {
+    "word": "minierë",
+    "definition": "Vend nga ku nxirren minerale ose lëndë të tjera nga nëntoka.",
+    "variations": [
+      "minierë",
+      "miniera",
+      "minierës",
+      "minierat"
+    ],
+    "emoji": "⛏️🏔️",
+    "id": "gl092"
+  },
+  "mirëkuptim": {
+    "word": "mirëkuptim",
+    "definition": "Aftësia për të kuptuar dhe pranuar mendimet ose ndjenjat e tjetrit.",
+    "variations": [
+      "mirëkuptim",
+      "mirëkuptimi"
+    ],
+    "emoji": "💬🤝",
+    "id": "gl093"
+  },
+  "mirëmbajtje": {
+    "word": "mirëmbajtje",
+    "definition": "Kujdesi për të mbajtur diçka të pastër, në rregull dhe pa dëmtime.",
+    "variations": [
+      "mirëmbajtjen",
+      "mirëmbajtjes"
+    ],
+    "emoji": "🧹🛠️",
+    "id": "gl094"
+  },
+  "mjedis": {
+    "word": "mjedis",
+    "definition": "Vendi dhe kushtet ku jetojmë, si ajri, uji, toka dhe hapësira përreth nesh.",
+    "variations": [
+      "mjedisi",
+      "mjedisin",
+      "mjedisor",
+      "mjedisore"
+    ],
+    "emoji": "🌎🏞️",
+    "id": "gl095"
+  },
+  "mjedis publik": {
+    "word": "mjedis publik",
+    "definition": "Vend i përbashkët që përdoret nga shumë njerëz, si parku, biblioteka, rruga ose teatri.",
+    "variations": [
+      "mjedise publike",
+      "mjedisin publik",
+      "mjediset publike"
+    ],
+    "emoji": "🏞️🏫",
+    "id": "gl096"
+  },
+  "monument natyror": {
+    "word": "monument natyror",
+    "definition": "Vend i veçantë në natyrë me vlerë të madhe, që duhet ruajtur.",
+    "variations": [
+      "monumente natyrore",
+      "monumenti natyror",
+      "monumentet natyrore"
+    ],
+    "emoji": "🌿🏞️",
+    "id": "gl097"
+  },
+  "mosmarrëveshje": {
+    "word": "mosmarrëveshje",
+    "definition": "Mosmarrëveshja është mospajtim mes njerëzve për një çështje.",
+    "variations": [
+      "mosmarrëveshje",
+      "mosmarrëveshjet"
+    ],
+    "emoji": "🗣️⚠️",
+    "id": "gl098"
+  },
+  "muze": {
+    "word": "muze",
+    "definition": "institucion ku ruhen dhe ekspozohen objekte me vlerë historike, kulturore ose natyrore.",
+    "variations": [
+      "muze",
+      "muzeu",
+      "muzeve",
+      "muzetë"
+    ],
+    "emoji": "🏛️🖼️",
+    "id": "gl099"
+  },
+  "natyrë": {
+    "word": "natyrë",
+    "definition": "Gjithçka që na rrethon dhe nuk është bërë nga njeriu, si bimët, kafshët, ajri, uji dhe toka.",
+    "variations": [
+      "natyra",
+      "natyrës",
+      "natyrore",
+      "natyror"
+    ],
+    "emoji": "🌿🌍",
+    "id": "gl100"
+  },
+  "ndotës": {
+    "word": "ndotës",
+    "definition": "Që ndot mjedisin ose e bën ajrin, ujin apo tokën më të papastër.",
+    "variations": [
+      "ndotëse",
+      "ndotet"
+    ],
+    "emoji": "🏭🌫️",
+    "id": "gl101"
+  },
+  "ndotje": {
+    "word": "ndotje",
+    "definition": "Prishja e pastërtisë së ajrit, ujit ose tokës nga mbeturinat dhe lëndët e dëmshme.",
+    "variations": [
+      "ndotja",
+      "ndotjes",
+      "ndot",
+      "ndotur"
+    ],
+    "emoji": "🏭🌫️",
+    "id": "gl102"
+  },
+  "ndrikull": {
+    "word": "ndrikull",
+    "definition": "Ndrikulla është gruaja që ka rol të veçantë në pagëzimin e fëmijës, si prind i dytë shpirtëror.",
+    "variations": [
+      "ndrikull",
+      "ndrikulla"
+    ],
+    "emoji": "👩👶",
+    "id": "gl103"
+  },
+  "normë shoqërore": {
+    "word": "normë shoqërore",
+    "definition": "Norma shoqërore është rregull sjelljeje që njerëzit e një shoqërie e ndjekin për të jetuar në rregull me njëri-tjetrin.",
+    "variations": [
+      "normë shoqërore",
+      "norma shoqërore",
+      "normat shoqërore"
+    ],
+    "emoji": "📏🤝",
+    "id": "gl104"
+  },
+  "nun": {
+    "word": "nun",
+    "definition": "Nuni është personi që ka rol të veçantë në pagëzimin e një fëmije dhe konsiderohet si prind i dytë shpirtëror.",
+    "variations": [
+      "nun",
+      "nuni"
+    ],
+    "emoji": "👨👶",
+    "id": "gl105"
+  },
+  "oksigjen": {
+    "word": "oksigjen",
+    "definition": "Gaz në ajër që na duhet për të marrë frymë.",
+    "variations": [
+      "oksigjen",
+      "oksigjeni",
+      "oksigjenit"
+    ],
+    "emoji": "💨🌳",
+    "id": "gl106"
+  },
+  "padrejtësi": {
+    "word": "padrejtësi",
+    "definition": "Padrejtësia është trajtim jo i drejtë ndaj dikujt.",
+    "variations": [
+      "padrejtësi",
+      "padrejtësia"
+    ],
+    "emoji": "❌⚖️",
+    "id": "gl107"
+  },
+  "pagëzim": {
+    "word": "pagëzim",
+    "definition": "Pagëzimi është një ceremoni fetare me rëndësi për fëmijën dhe familjen.",
+    "variations": [
+      "pagëzim",
+      "pagëzimi"
+    ],
+    "emoji": "⛪👶",
+    "id": "gl108"
+  },
+  "panair": {
+    "word": "panair",
+    "definition": "ngjarje ose vend ku ekspozohen dhe shpesh shiten produkte të ndryshme.",
+    "variations": [
+      "panair",
+      "panaire",
+      "panairi",
+      "panairet"
+    ],
+    "emoji": "🏪🎪",
+    "id": "gl109"
+  },
+  "pandemi": {
+    "word": "pandemi",
+    "definition": "Sëmundje që përhapet në shumë vende të botës dhe prek shumë njerëz.",
+    "variations": [
+      "pandemia",
+      "pandemisë"
+    ],
+    "emoji": "🌍🦠",
+    "id": "gl110"
+  },
+  "park kombëtar": {
+    "word": "park kombëtar",
+    "definition": "Zonë e mbrojtur natyrore që ruhet për bimët, kafshët dhe bukurinë e saj.",
+    "variations": [
+      "park kombëtar",
+      "parku kombëtar",
+      "parqe kombëtare"
+    ],
+    "emoji": "🌲🏞️🛡️",
+    "id": "gl111"
+  },
+  "parlament": {
+    "word": "parlament",
+    "definition": "Institucioni ku përfaqësuesit e popullit diskutojnë dhe marrin vendime për vendin.",
+    "variations": [
+      "parlamenti",
+      "parlamentit"
+    ],
+    "emoji": "🏛️🗣️",
+    "id": "gl112"
+  },
+  "pastërti": {
+    "word": "pastërti",
+    "definition": "Gjendja kur një vend, send ose trup është i pastër dhe pa papastërti.",
+    "variations": [
+      "pastërtinë"
+    ],
+    "emoji": "✨🧼",
+    "id": "gl113"
+  },
+  "pastrim": {
+    "word": "pastrim",
+    "definition": "Heqja e papastërtive dhe mbeturinave për ta bërë një vend të pastër.",
+    "variations": [
+      "pastrimi",
+      "pastroj",
+      "pastrohen",
+      "pastruar"
+    ],
+    "emoji": "🧹✨",
+    "id": "gl114"
+  },
+  "pasuri": {
+    "word": "pasuri",
+    "definition": "Pasuria është tërësia e të mirave që ka një person ose familje, si para, tokë, shtëpi ose sende me vlerë.",
+    "variations": [
+      "pasuri",
+      "pasuria"
+    ],
+    "emoji": "💰🏡",
+    "id": "gl115"
+  },
+  "pasuri mbitokësore": {
+    "word": "pasuri mbitokësore",
+    "definition": "Pasuri natyrore që gjenden mbi tokë, si malet, lumenjtë dhe pyjet.",
+    "variations": [
+      "pasuri mbitokësore",
+      "pasuritë mbitokësore"
+    ],
+    "emoji": "🏞️🌲",
+    "id": "gl116"
+  },
+  "pasuri natyrore": {
+    "word": "pasuri natyrore",
+    "definition": "Të mira që i jep natyra, si uji, pyjet, malet dhe mineralet.",
+    "variations": [
+      "pasuri natyrore",
+      "pasuria natyrore",
+      "pasuritë natyrore"
+    ],
+    "emoji": "🌿⛰️",
+    "id": "gl117"
+  },
+  "pasuri nëntokësore": {
+    "word": "pasuri nëntokësore",
+    "definition": "Pasuri natyrore që gjenden nën tokë, si mineralet dhe thëngjilli.",
+    "variations": [
+      "pasuri nëntokësore",
+      "pasuritë nëntokësore"
+    ],
+    "emoji": "⛏️🪨",
+    "id": "gl118"
+  },
+  "patriarkal": {
+    "word": "patriarkal",
+    "definition": "Që lidhet me një mënyrë të vjetër familjare ku vendoste kryesisht burri më i vjetër.",
+    "variations": [
+      "patriarkal",
+      "patriarkale",
+      "familja patriarkale"
+    ],
+    "emoji": "🏠👴",
+    "id": "gl119"
+  },
+  "përfaqësues": {
+    "word": "përfaqësues",
+    "definition": "Person që flet ose vepron në emër të të tjerëve.",
+    "variations": [
+      "përfaqësuesi",
+      "përfaqësuese",
+      "përfaqësuesit"
+    ],
+    "emoji": "🙋👥",
+    "id": "gl120"
+  },
+  "përgjegjësi": {
+    "word": "përgjegjësi",
+    "definition": "Detyrë që duhet ta kryesh me kujdes dhe seriozitet.",
+    "variations": [
+      "përgjegjësi",
+      "përgjegjësia",
+      "përgjegjësië"
+    ],
+    "emoji": "📌✅",
+    "id": "gl121"
+  },
+  "përkatësi kulturore": {
+    "word": "përkatësi kulturore",
+    "definition": "Përkatësia kulturore është lidhja që ka një njeri me kulturën, traditat dhe zakonet e grupit të tij.",
+    "variations": [
+      "përkatësi kulturore",
+      "përkatësia kulturore"
+    ],
+    "emoji": "🤝🎭",
+    "id": "gl122"
+  },
+  "përpunim": {
+    "word": "përpunim",
+    "definition": "ndryshimi ose përgatitja e një lënde për ta bërë gati për përdorim.",
+    "variations": [
+      "përpunim",
+      "përpunimi",
+      "përpunimit"
+    ],
+    "emoji": "⚙️🛠️",
+    "id": "gl123"
+  },
+  "planet": {
+    "word": "planet",
+    "definition": "Trup i madh qiellor që rrotullohet rreth një ylli; Toka është planeti ku jetojmë ne.",
+    "variations": [
+      "planeti",
+      "planetin",
+      "planetit"
+    ],
+    "emoji": "🌍🪐",
+    "id": "gl124"
+  },
+  "plis": {
+    "word": "plis",
+    "definition": "Kapelë tradicionale e bardhë që mbahet nga burrat shqiptarë.",
+    "variations": [
+      "plisa",
+      "plisat"
+    ],
+    "emoji": "🤍🧢",
+    "id": "gl125"
+  },
+  "prejardhje": {
+    "word": "prejardhje",
+    "definition": "Prejardhja tregon nga vjen një person ose familja e tij.",
+    "variations": [
+      "prejardhje",
+      "prejardhja"
+    ],
+    "emoji": "🌱👪",
+    "id": "gl126"
+  },
+  "premtim": {
+    "word": "premtim",
+    "definition": "Fjalë ose zotim që dikush jep për të bërë diçka në të ardhmen.",
+    "variations": [
+      "premtimi",
+      "premtime",
+      "premtimet"
+    ],
+    "emoji": "🤝💬",
+    "id": "gl127"
+  },
+  "prodhim vendor": {
+    "word": "prodhim vendor",
+    "definition": "produkt i bërë ose i rritur në vendin tonë.",
+    "variations": [
+      "prodhim vendor",
+      "prodhime vendore",
+      "prodhimeve vendore"
+    ],
+    "emoji": "🏭🇽🇰",
+    "id": "gl128"
+  },
+  "projekt": {
+    "word": "projekt",
+    "definition": "Plan i menduar për të bërë ose përmirësuar diçka.",
+    "variations": [
+      "projekti",
+      "projekte",
+      "projekti"
+    ],
+    "emoji": "📐📝",
+    "id": "gl129"
+  },
+  "pronë": {
+    "word": "pronë",
+    "definition": "Prona është ajo që i përket dikujt, si tokë, shtëpi, para ose sende të tjera me vlerë.",
+    "variations": [
+      "pronë",
+      "prona",
+      "prona"
+    ],
+    "emoji": "🏠📦",
+    "id": "gl130"
+  },
+  "punim dore": {
+    "word": "punim dore",
+    "definition": "Send i bërë me dorë dhe me kujdes, jo nga makineritë.",
+    "variations": [
+      "punime dore",
+      "punimi i dorës",
+      "punimet e dorës"
+    ],
+    "emoji": "👐🧶",
+    "id": "gl131"
+  },
+  "pushtet lokal": {
+    "word": "pushtet lokal",
+    "definition": "Drejtimi i komunës ose i qytetit nga organet vendore.",
+    "variations": [
+      "pushteti lokal"
+    ],
+    "emoji": "🏛️📍",
+    "id": "gl132"
+  },
+  "pushtet qendror": {
+    "word": "pushtet qendror",
+    "definition": "Drejtimi i shtetit nga institucionet kryesore të vendit.",
+    "variations": [
+      "pushteti qendror"
+    ],
+    "emoji": "🏛️🇽🇰",
+    "id": "gl133"
+  },
+  "pyll": {
+    "word": "pyll",
+    "definition": "Vend me shumë drurë, bimë dhe kafshë.",
+    "variations": [
+      "pyje",
+      "pyjet",
+      "pyllin",
+      "pyjeve"
+    ],
+    "emoji": "🌲🌳",
+    "id": "gl134"
+  },
+  "qarkullim rrugor": {
+    "word": "qarkullim rrugor",
+    "definition": "Lëvizja e njerëzve dhe e mjeteve në rrugë sipas rregullave.",
+    "variations": [
+      "qarkullimi rrugor",
+      "qarkullimit rrugor"
+    ],
+    "emoji": "🚦🚗",
+    "id": "gl135"
+  },
+  "qëndisur": {
+    "word": "qëndisur",
+    "definition": "i zbukuruar me fije dhe modele të bëra me gjilpërë.",
+    "variations": [
+      "qëndisur",
+      "qëndisura",
+      "qëndisje"
+    ],
+    "emoji": "🪡🌸",
+    "id": "gl136"
+  },
+  "qeramikë": {
+    "word": "qeramikë",
+    "definition": "objekt ose enë e bërë nga dheu i pjekur.",
+    "variations": [
+      "qeramikë",
+      "qeramika"
+    ],
+    "emoji": "🏺🔥",
+    "id": "gl137"
+  },
+  "qeveri": {
+    "word": "qeveri",
+    "definition": "Grupi që drejton shtetin dhe punon për çështjet e vendit.",
+    "variations": [
+      "qeveria",
+      "qeverisë",
+      "qeveritë"
+    ],
+    "emoji": "🏛️🇽🇰",
+    "id": "gl138"
+  },
+  "qilim": {
+    "word": "qilim",
+    "definition": "mbulesë e punuar për dysheme ose mur, shpesh me ngjyra e figura.",
+    "variations": [
+      "qilim",
+      "qilima",
+      "qilimat"
+    ],
+    "emoji": "🧵🏠",
+    "id": "gl139"
+  },
+  "qumështore": {
+    "word": "qumështore",
+    "definition": "vend ose ndërmarrje që përpunon qumësht dhe prodhon ushqime nga qumështi.",
+    "variations": [
+      "qumështore",
+      "qumështoret"
+    ],
+    "emoji": "🥛🏭",
+    "id": "gl140"
+  },
+  "qytetar": {
+    "word": "qytetar",
+    "definition": "Njeri që jeton në një shtet ose qytet dhe ka të drejta e detyra në të.",
+    "variations": [
+      "qytetari",
+      "qytetarë",
+      "qytetarët"
+    ],
+    "emoji": "🧍🏙️",
+    "id": "gl141"
+  },
+  "reduktim": {
+    "word": "reduktim",
+    "definition": "Zvogëlimi i sasisë së diçkaje, sidomos i mbeturinave.",
+    "variations": [
+      "reduktimi",
+      "reduktimin",
+      "redukto",
+      "zvogëlim"
+    ],
+    "emoji": "⬇️♻️",
+    "id": "gl142"
+  },
+  "regjisor": {
+    "word": "regjisor",
+    "definition": "Njeri që udhëheq realizimin e një filmi ose shfaqjeje.",
+    "variations": [
+      "regjisori",
+      "regjisorë",
+      "regjisorët"
+    ],
+    "emoji": "🎬📽️",
+    "id": "gl143"
+  },
+  "republikë": {
+    "word": "republikë",
+    "definition": "Formë e shtetit ku vendi drejtohet sipas ligjeve dhe përfaqësuesve të zgjedhur.",
+    "variations": [
+      "republikë",
+      "republika",
+      "republikës"
+    ],
+    "emoji": "🏛️🇽🇰",
+    "id": "gl144"
+  },
+  "respekt": {
+    "word": "respekt",
+    "definition": "Sjellje e mirë ndaj të tjerëve, duke i vlerësuar dhe mos i lënduar.",
+    "variations": [
+      "respekt",
+      "respekti",
+      "respektoj",
+      "respektojnë",
+      "respektim"
+    ],
+    "emoji": "🤝💛",
+    "id": "gl145"
+  },
+  "riciklim": {
+    "word": "riciklim",
+    "definition": "Përdorimi përsëri i materialeve të vjetra për të bërë gjëra të reja.",
+    "variations": [
+      "riciklim",
+      "riciklimi"
+    ],
+    "emoji": "♻️🌍",
+    "id": "gl146"
+  },
+  "ripërdorim": {
+    "word": "ripërdorim",
+    "definition": "Përdorimi përsëri i një sendi në vend që të hidhet.",
+    "variations": [
+      "ripërdorimi",
+      "ripërdorimit",
+      "ripërdor",
+      "ripërdoret"
+    ],
+    "emoji": "🔁🧴",
+    "id": "gl147"
+  },
+  "rol": {
+    "word": "rol",
+    "definition": "Detyra ose pjesa që ka dikush në familje, shkollë ose shoqëri.",
+    "variations": [
+      "rol",
+      "roli",
+      "rolet"
+    ],
+    "emoji": "🎭📌",
+    "id": "gl148"
+  },
+  "rregull": {
+    "word": "rregull",
+    "definition": "Udhëzim që tregon si duhet të sillemi ose të veprojmë në një vend apo situatë.",
+    "variations": [
+      "rregulla",
+      "rregullat"
+    ],
+    "emoji": "📏✅",
+    "id": "gl149"
+  },
+  "rregullore": {
+    "word": "rregullore",
+    "definition": "Grup rregullash që tregojnë si duhet të veprohet në një vend ose situatë.",
+    "variations": [
+      "rregullorja",
+      "rregulloreje",
+      "rregulloret"
+    ],
+    "emoji": "📘📏",
+    "id": "gl150"
+  },
+  "rruaza": {
+    "word": "rruaza",
+    "definition": "Kokrra të vogla me ngjyra që përdoren për zbukurime dhe stoli.",
+    "variations": [
+      "rruazë",
+      "rruazat"
+    ],
+    "emoji": "📿✨",
+    "id": "gl151"
+  },
+  "sëmundje ngjitëse": {
+    "word": "sëmundje ngjitëse",
+    "definition": "Sëmundje që kalon nga një njeri te tjetri.",
+    "variations": [
+      "sëmundjet ngjitëse",
+      "sëmundjes ngjitëse"
+    ],
+    "emoji": "🦠🤒",
+    "id": "gl152"
+  },
+  "sensibilizim": {
+    "word": "sensibilizim",
+    "definition": "Ngritje e vetëdijes së njerëzve për një çështje të rëndësishme.",
+    "variations": [
+      "sensibilizim",
+      "sensibilizimi"
+    ],
+    "emoji": "📢💡",
+    "id": "gl153"
+  },
+  "shërbim": {
+    "word": "shërbim",
+    "definition": "Punë ose ndihmë që u ofrohet njerëzve.",
+    "variations": [
+      "shërbime",
+      "shërbimin"
+    ],
+    "emoji": "🤝🏢",
+    "id": "gl154"
+  },
+  "shfrytëzim": {
+    "word": "shfrytëzim",
+    "definition": "Përdorimi i diçkaje për dobi ose nevojë.",
+    "variations": [
+      "shfrytëzim",
+      "shfrytëzimi",
+      "shfrytëzimit"
+    ],
+    "emoji": "🛠️📦",
+    "id": "gl155"
+  },
+  "shkelje": {
+    "word": "shkelje",
+    "definition": "Shkelja është mosrespektimi i një rregulli, ligji ose të drejte.",
+    "variations": [
+      "shkelje",
+      "shkeljet"
+    ],
+    "emoji": "🚫📜",
+    "id": "gl156"
+  },
+  "shkëmbim": {
+    "word": "shkëmbim",
+    "definition": "Dhënie dhe marrje e gjërave, ideve ose përvojave mes njerëzve.",
+    "variations": [
+      "shkëmbime",
+      "shkëmbimi"
+    ],
+    "emoji": "🔄🤝",
+    "id": "gl157"
+  },
+  "shkuesi": {
+    "word": "shkuesi",
+    "definition": "Shkuesi është personi që dikur ndërmjetësonte mes dy familjeve për fejesë ose martesë.",
+    "variations": [
+      "shkuesi",
+      "shkuesit"
+    ],
+    "emoji": "🤝💍",
+    "id": "gl158"
+  },
+  "shoqëri": {
+    "word": "shoqëri",
+    "definition": "Njerëzit që jetojnë dhe veprojnë së bashku në një vend ose vendbanim.",
+    "variations": [
+      "shoqëria",
+      "shoqërore"
+    ],
+    "emoji": "👥🌍",
+    "id": "gl159"
+  },
+  "shpellë": {
+    "word": "shpellë",
+    "definition": "Hapësirë natyrore brenda shkëmbit ose malit.",
+    "variations": [
+      "shpellë",
+      "shpella",
+      "shpellës"
+    ],
+    "emoji": "🪨🌄",
+    "id": "gl160"
+  },
+  "shtet": {
+    "word": "shtet",
+    "definition": "Vend i organizuar me qeveri, ligje dhe kufij të caktuar.",
+    "variations": [
+      "shteti",
+      "shtete",
+      "shtetet"
+    ],
+    "emoji": "🏛️🌍",
+    "id": "gl161"
+  },
+  "shtet ligjor": {
+    "word": "shtet ligjor",
+    "definition": "Shtet ku të gjithë i binden ligjit dhe ku vendimet merren sipas rregullave.",
+    "variations": [
+      "shtet ligjor",
+      "shtetit ligjor"
+    ],
+    "emoji": "🏛️⚖️",
+    "id": "gl162"
+  },
+  "shumetnik": {
+    "word": "shumetnik",
+    "definition": "Që ka shumë grupe etnike ose popuj të ndryshëm në një vend.",
+    "variations": [
+      "shumetnike",
+      "shumetnitet"
+    ],
+    "emoji": "🌍👨‍👩‍👧‍👦",
+    "id": "gl163"
+  },
+  "siguri": {
+    "word": "siguri",
+    "definition": "Gjendja kur je i mbrojtur dhe pa rrezik.",
+    "variations": [
+      "sigurt",
+      "siguria"
+    ],
+    "emoji": "🛡️🔒",
+    "id": "gl164"
+  },
+  "simbol": {
+    "word": "simbol",
+    "definition": "Shenjë ose figurë që paraqet një ide, një vend ose një kuptim të veçantë.",
+    "variations": [
+      "simbole",
+      "simboli"
+    ],
+    "emoji": "🚩⭐",
+    "id": "gl165"
+  },
+  "sovran": {
+    "word": "sovran",
+    "definition": "Sovran do të thotë që një shtet qeveris veten dhe merr vetë vendimet e tij.",
+    "variations": [
+      "sovran",
+      "sovrane"
+    ],
+    "emoji": "🏛️🛡️",
+    "id": "gl166"
+  },
+  "termocentral": {
+    "word": "termocentral",
+    "definition": "Vend ku prodhohet energjia elektrike duke përdorur lëndë djegëse.",
+    "variations": [
+      "termocentral",
+      "termocentrale",
+      "termocentralet"
+    ],
+    "emoji": "🏭⚡",
+    "id": "gl167"
+  },
+  "territor": {
+    "word": "territor",
+    "definition": "Sipërfaqja tokësore që i përket një shteti ose vendi.",
+    "variations": [
+      "territori",
+      "territore"
+    ],
+    "emoji": "🗺️📍",
+    "id": "gl168"
+  },
+  "thëngjill": {
+    "word": "thëngjill",
+    "definition": "Lëndë që nxirret nga toka dhe përdoret për prodhimin e energjisë.",
+    "variations": [
+      "thëngjill",
+      "thëngjilli",
+      "thëngjillit"
+    ],
+    "emoji": "⚫🔥",
+    "id": "gl169"
+  },
+  "tirq": {
+    "word": "tirq",
+    "definition": "Pantallona tradicionale për burra, të punuara zakonisht prej leshi.",
+    "variations": [
+      "tirqit",
+      "tirq",
+      "tirqve"
+    ],
+    "emoji": "👖🧵",
+    "id": "gl170"
+  },
+  "tokë pjellore": {
+    "word": "tokë pjellore",
+    "definition": "Tokë e mirë për mbjellje, ku bimët rriten lehtë.",
+    "variations": [
+      "tokë pjellore",
+      "toka pjellore",
+      "tokat pjellore"
+    ],
+    "emoji": "🌱🌾",
+    "id": "gl171"
+  },
+  "tolerancë": {
+    "word": "tolerancë",
+    "definition": "Pranimi i dallimeve te të tjerët pa grindje ose paragjykim.",
+    "variations": [
+      "tolerancë",
+      "toleranca"
+    ],
+    "emoji": "🌍🤲",
+    "id": "gl172"
+  },
+  "traditë": {
+    "word": "traditë",
+    "definition": "Zakon ose mënyrë veprimi që përcillet nga brezi në brez.",
+    "variations": [
+      "tradita",
+      "traditat",
+      "traditave"
+    ],
+    "emoji": "🎎📚",
+    "id": "gl173"
+  },
+  "trafik": {
+    "word": "trafik",
+    "definition": "Lëvizja e mjeteve në rrugë.",
+    "variations": [
+      "trafiku"
+    ],
+    "emoji": "🚗🚦",
+    "id": "gl174"
+  },
+  "transport publik": {
+    "word": "transport publik",
+    "definition": "Mjete udhëtimi që përdoren nga shumë njerëz, si autobusi ose treni.",
+    "variations": [
+      "transporti publik",
+      "transportin publik"
+    ],
+    "emoji": "🚌🚆",
+    "id": "gl175"
+  },
+  "trashëgimi": {
+    "word": "trashëgimi",
+    "definition": "Gjërat me vlerë që na janë lënë nga të parët dhe ruhen edhe sot.",
+    "variations": [
+      "trashëgimia",
+      "trashëgimisë"
+    ],
+    "emoji": "🏺📜",
+    "id": "gl176"
+  },
+  "trashëgimtar": {
+    "word": "trashëgimtar",
+    "definition": "Trashëgimtari është personi që merr pasuri ose të drejta si trashëgimi.",
+    "variations": [
+      "trashëgimtar",
+      "trashëgimtarë",
+      "trashëgimtarë të pasurisë"
+    ],
+    "emoji": "👨‍👩‍👧📜",
+    "id": "gl177"
+  },
+  "udhëtar": {
+    "word": "udhëtar",
+    "definition": "Njeri që lëviz nga një vend në një tjetër me një mjet transporti.",
+    "variations": [
+      "udhëtarë",
+      "udhëtarët"
+    ],
+    "emoji": "🧍🎒",
+    "id": "gl178"
+  },
+  "ujëra nëntokësore": {
+    "word": "ujëra nëntokësore",
+    "definition": "Ujëra që gjenden nën sipërfaqen e tokës.",
+    "variations": [
+      "ujëra nëntokësore",
+      "ujërat nëntokësore"
+    ],
+    "emoji": "💧⬇️",
+    "id": "gl179"
+  },
+  "ujëra sipërfaqësore": {
+    "word": "ujëra sipërfaqësore",
+    "definition": "Ujëra që gjenden mbi sipërfaqen e tokës, si lumenjtë dhe liqenet.",
+    "variations": [
+      "ujëra sipërfaqësore",
+      "ujërat sipërfaqësore"
+    ],
+    "emoji": "💧🏞️",
+    "id": "gl180"
+  },
+  "ujëvarë": {
+    "word": "ujëvarë",
+    "definition": "Vend ku uji bie nga lart poshtë në natyrë.",
+    "variations": [
+      "ujëvarë",
+      "ujëvara",
+      "ujëvarës"
+    ],
+    "emoji": "💧🏞️",
+    "id": "gl181"
+  },
+  "vaksinë": {
+    "word": "vaksinë",
+    "definition": "Lëndë që merret për ta mbrojtur trupin nga një sëmundje.",
+    "variations": [
+      "vaksinë",
+      "vaksina",
+      "vaksinës",
+      "vaksinën"
+    ],
+    "emoji": "💉🛡️",
+    "id": "gl182"
+  },
+  "vaksinim": {
+    "word": "vaksinim",
+    "definition": "Marrja e vaksinës për t’u mbrojtur nga sëmundjet.",
+    "variations": [
+      "vaksinimi",
+      "vaksinohen",
+      "vaksinoheshin"
+    ],
+    "emoji": "💉🩺",
+    "id": "gl183"
+  },
+  "vendim": {
+    "word": "vendim",
+    "definition": "Përfundim ose zgjedhje që merret pas mendimit dhe diskutimit.",
+    "variations": [
+      "vendimi",
+      "vendime",
+      "vendimet"
+    ],
+    "emoji": "✅🧾",
+    "id": "gl184"
+  },
+  "vendimmarrje": {
+    "word": "vendimmarrje",
+    "definition": "Procesi i zgjedhjes së një veprimi ose zgjidhjeje pas mendimit dhe diskutimit.",
+    "variations": [
+      "vendimmarrje",
+      "vendimmarrja"
+    ],
+    "emoji": "🧠🗳️",
+    "id": "gl185"
+  },
+  "vendkalim kufitar": {
+    "word": "vendkalim kufitar",
+    "definition": "Vend i caktuar ku kalohet nga një shtet në një shtet tjetër.",
+    "variations": [
+      "vendkalime kufitare",
+      "vendkalimi kufitar"
+    ],
+    "emoji": "🚗🛂",
+    "id": "gl186"
+  },
+  "veshje kombëtare": {
+    "word": "veshje kombëtare",
+    "definition": "Rroba tradicionale që përfaqësojnë kulturën e një populli.",
+    "variations": [
+      "veshja kombëtare",
+      "veshjet kombëtare"
+    ],
+    "emoji": "👘🇦🇱",
+    "id": "gl187"
+  },
+  "vetëdijësim": {
+    "word": "vetëdijësim",
+    "definition": "Të kuptuarit më mirë të një problemi dhe rëndësisë së tij.",
+    "variations": [
+      "vetëdijësimi",
+      "vetëdijësohen",
+      "vetëdijësimin"
+    ],
+    "emoji": "💡🧠",
+    "id": "gl188"
+  },
+  "virus": {
+    "word": "virus",
+    "definition": "Mikrob shumë i vogël që mund të shkaktojë sëmundje.",
+    "variations": [
+      "viruse",
+      "viruset"
+    ],
+    "emoji": "🦠🔬",
+    "id": "gl189"
+  },
+  "vizitor": {
+    "word": "vizitor",
+    "definition": "njeri që shkon për të parë një vend, një ngjarje ose një ekspozitë.",
+    "variations": [
+      "vizitor",
+      "vizitorë",
+      "vizitorët"
+    ],
+    "emoji": "🚶👀",
+    "id": "gl190"
+  },
+  "vlerë kulturore": {
+    "word": "vlerë kulturore",
+    "definition": "diçka e rëndësishme për kulturën dhe historinë e një populli.",
+    "variations": [
+      "vlerë kulturore",
+      "vlera kulturore",
+      "vlerat kulturore"
+    ],
+    "emoji": "🏺⭐",
+    "id": "gl191"
+  },
+  "votim": {
+    "word": "votim",
+    "definition": "Procesi kur njerëzit zgjedhin dikë ose shprehin mendimin e tyre me votë.",
+    "variations": [
+      "votimi",
+      "votime",
+      "votimet"
+    ],
+    "emoji": "🗳️✅",
+    "id": "gl192"
+  },
+  "vresht": {
+    "word": "vresht",
+    "definition": "tokë ku mbillen dhe rriten hardhi rrushi.",
+    "variations": [
+      "vresht",
+      "vreshta",
+      "vreshtat"
+    ],
+    "emoji": "🍇🌿",
+    "id": "gl193"
+  },
+  "zakon": {
+    "word": "zakon",
+    "definition": "Mënyrë e zakonshme e veprimit në një familje, komunitet ose popull.",
+    "variations": [
+      "zakone",
+      "zakonet"
+    ],
+    "emoji": "🔁👪",
+    "id": "gl194"
+  },
+  "zanatçi": {
+    "word": "zanatçi",
+    "definition": "Njeri që bën një punë të veçantë me dorë dhe me mjeshtëri.",
+    "variations": [
+      "zanatçiu",
+      "zanatçinj",
+      "zanatçinjtë"
+    ],
+    "emoji": "🔨🛠️",
+    "id": "gl195"
+  },
+  "zbatim": {
+    "word": "zbatim",
+    "definition": "Vënia në praktikë e një rregulli, ligji ose vendimi.",
+    "variations": [
+      "zbatim",
+      "zbatimi",
+      "zbatoj",
+      "zbatohet"
+    ],
+    "emoji": "✅📋",
+    "id": "gl196"
+  },
+  "zdrukthëtar": {
+    "word": "zdrukthëtar",
+    "definition": "Mjeshtër që punon me dru për të bërë sende të ndryshme.",
+    "variations": [
+      "zdrukthëtarë",
+      "zdrukthëtari",
+      "zdrukthëtarët"
+    ],
+    "emoji": "🪵🛠️",
+    "id": "gl197"
+  },
+  "zejtar": {
+    "word": "zejtar",
+    "definition": "Njeri që punon një zeje dhe bën sende me dorë.",
+    "variations": [
+      "zejtari",
+      "zejtarë",
+      "zejtarët"
+    ],
+    "emoji": "🛠️🧶",
+    "id": "gl198"
+  },
+  "zgjedhje": {
+    "word": "zgjedhje",
+    "definition": "Procesi i përzgjedhjes së një personi ose përfaqësuesi me votë.",
+    "variations": [
+      "zgjedhja",
+      "zgjedhjet",
+      "zgjedhur"
+    ],
+    "emoji": "🗳️📋",
+    "id": "gl199"
+  },
+  "zhvillim i qëndrueshëm": {
+    "word": "zhvillim i qëndrueshëm",
+    "definition": "Përparim që bëhet me kujdes, pa i dëmtuar burimet për të ardhmen.",
+    "variations": [
+      "zhvillim i qëndrueshëm",
+      "zhvillimi i qëndrueshëm"
+    ],
+    "emoji": "🌱♻️",
+    "id": "gl200"
+  },
+  "zhvillim turistik": {
+    "word": "zhvillim turistik",
+    "definition": "Përmirësim i një vendi për të tërhequr vizitorë dhe turistë.",
+    "variations": [
+      "zhvillim turistik",
+      "zhvillimi turistik"
+    ],
+    "emoji": "🧳🏞️",
+    "id": "gl201"
+  }
+}

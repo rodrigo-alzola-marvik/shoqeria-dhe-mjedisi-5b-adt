@@ -72,7 +72,7 @@
     }
 </style>
 
-<div id="content" class="container content mx-auto w-full min-h-screen px-8 py-8 flex items-center justify-center opacity-0">
+<div id="content" class="container content mx-auto w-full min-h-screen px-8 max-sm:px-2 py-8 flex items-center justify-center opacity-0">
     <section
         id="simple-main"
         data-section-type="activity_quiz"
@@ -80,11 +80,10 @@
         data-id="qz009"
         data-area-id="qz009"
         data-correct-answers='{&quot;qz009_o0&quot;:false,&quot;qz009_o1&quot;:true,&quot;qz009_o2&quot;:false}'
-        data-option-explanations='{&quot;qz009_o0&quot;:&quot;qz009_o0_exp&quot;,&quot;qz009_o1&quot;:&quot;qz009_o1_exp&quot;,&quot;qz009_o2&quot;:&quot;qz009_o2_exp&quot;}'
-    >
-        <div class="flex w-full flex-col items-center gap-10 px-6 py-10">
+        data-option-explanations='{&quot;qz009_o0&quot;:&quot;qz009_o0_exp&quot;,&quot;qz009_o1&quot;:&quot;qz009_o1_exp&quot;,&quot;qz009_o2&quot;:&quot;qz009_o2_exp&quot;}' class="w-full min-w-0">
+        <div class="flex w-full flex-col items-center gap-10 px-6 max-sm:px-0 py-10">
             <div class="quiz-card w-full max-w-3xl overflow-hidden rounded-3xl">
-                <header class="quiz-header px-8 py-8 text-center">
+                <header class="quiz-header px-8 max-sm:px-4 py-8 text-center" style="background-color:#9d3ff6">
                     <p
                         id="qz009-question-label"
                         class="quiz-question adt-h2 font-bold tracking-tight"

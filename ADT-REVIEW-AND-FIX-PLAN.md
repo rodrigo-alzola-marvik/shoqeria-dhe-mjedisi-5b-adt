@@ -27,7 +27,12 @@ If the PDF or the bundle is missing, stop and say so. Everything else is optiona
 ## 3. Rules that hold throughout
 
 1. **Read the bundle's own instructions first and obey them.** If the bundle declares an editing contract, every fix stays inside it. If the only way to fix something breaks the contract, do not apply it; report it as unfixed and say which rule blocks it.
-2. **Never edit compiled or generated runtime files** (the reader's scripts, generated stylesheets). If the fault is there, report it.
+2. **The delivered bundle must be correct as it stands.** Do not leave anything for the authoring tool to regenerate on re-import. Every file that holds a copy of, or data derived from, something you changed is updated in the same change:
+   - an offline or preloaded copy that embeds pages, texts or indexes is rebuilt from the real files, keeping its code untouched;
+   - interface and feedback strings stored as data (for example a translations file) are corrected there;
+   - packaging manifests list the files that now exist.
+
+   What stays off limits is compiled program code: the reader's scripts and generated stylesheets. If a fault can only be fixed there, report it. Where the bundle's own instructions forbid editing a derived data file that must change for the bundle to be correct, the correctness of the delivered bundle wins: make the change, keep it to data only, and list it in the report so the person re-importing knows.
 3. **Keep identities stable.** Do not rename pages, section identifiers or element identifiers. New content gets new, book-wide unique identifiers. Keep every index file that lists pages, identifiers, texts or activities in step with the pages, in the same change.
 4. **Do not change the book's content.** Do not add, drop, reword or reorder learning content beyond what a fix needs. Never invent text, answers or pictures that the PDF does not support.
 5. **Do not act on assumptions about how the reader behaves.** Before changing an activity, read how the reader runtime handles that activity type and what markup it expects, or test it. Reading the runtime is allowed; editing it is not.
@@ -45,9 +50,10 @@ If the PDF or the bundle is missing, stop and say so. Everything else is optiona
 2. **Learn the bundle.** Read its instructions, its manifest, the reading-order file, the table of contents, the text catalogue for each language, and at least one page of each kind (content, each activity type, quiz). Note the editing rules, the identifier conventions, the activity types in use, and the checklist the bundle says to run before hand-back.
 3. **Learn the reader.** Find which activity types the runtime supports and what markup, attributes and answer-key format each expects. Note how it turns pages, loads text, and validates answers.
 4. **Render the PDF.** Produce one image per PDF page and extract the text of each page.
-5. **Serve the bundle** with a plain local web server and open it in a real browser engine you can drive (load a page, set the viewport, send keyboard events, read the console, take screenshots). Use a port nothing else is using, and disable caching: a stale cached or offline copy showing old pages cost real time in earlier sessions. If the bundle has an offline copy of its pages, find out whether it can go stale after your edits and how it is regenerated; if you cannot regenerate it within the rules, report that.
-6. **Screenshot every screen** at desktop width (1280 px) and phone width (390 px), full height, after the reader has finished loading. Record console errors and failed file loads per screen.
-7. **Build the screen map.** One row per screen, in reading order: screen file, the PDF page(s) it comes from, its type, and one line saying what it asks the learner to do. This table drives everything after it.
+5. **Serve the bundle** with a plain local web server and open it in a real browser engine you can drive (load a page, set the viewport, send keyboard events, read the console, take screenshots). Use a port nothing else is using, and disable caching: a stale cached copy showing old pages cost real time in earlier sessions.
+6. **Find every derived copy.** Search the bundle for files that embed or repeat page content, texts, indexes or file lists (an offline preloader, a packaging manifest, a search index). For each, work out how it is built from the real files and write a small rebuild step you can rerun. Check before you start whether the copy already disagrees with the real files; if it does, that is a finding. While you test, make sure you are seeing the real files and not the copy; before you hand back, rebuild the copy and test once more with it in place.
+7. **Screenshot every screen** at desktop width (1280 px) and phone width (390 px), full height, after the reader has finished loading. Record console errors and failed file loads per screen.
+8. **Build the screen map.** One row per screen, in reading order: screen file, the PDF page(s) it comes from, its type, and one line saying what it asks the learner to do. This table drives everything after it.
 
 If you cannot drive a browser at all, say so at the top of the report, do the checks that need only the files, and mark every visual and interaction check as not done. Do not claim a screen works without having run it.
 
@@ -149,7 +155,7 @@ Go through every observation in the validation outputs and earlier review notes.
 | Fix | It is real, it is present now, and it affects content, clarity, operability, legibility or accessibility. Add it to the findings register (merge with a finding you already have if it is the same fault) |
 | Already resolved | The bundle no longer shows it |
 | Not acted on | It only says the screen does not look like the printed page (banner shape, icon style, spacing) while the screen is clear and usable; or it is a false positive you have verified; or acting on it would break the editing rules or change the book's content |
-| Cannot fix | It is real but lies in files you may not edit, or needs something you do not have |
+| Cannot fix | It is real but can only be fixed in compiled program code, or needs something you do not have |
 
 Rules of thumb: accessibility-engine violations are real unless you can show otherwise; "needs review" results must be looked at, not skipped; a rejection about fidelity of appearance alone is not a defect; a rejection that mentions clipping, overlap, missing or duplicated content, wrong reading order, or missing or misplaced answer fields is.
 
@@ -163,7 +169,7 @@ Work through the register: blockers first, then majors, then minors. Group findi
 
 1. **Compare.** Look again at the PDF page and the current screen. Confirm the finding and its cause.
 2. **Decide** the smallest fix that stays inside the editing rules.
-3. **Change** the page, and in the same step every file that must agree with it (text catalogue, identifier lists, activity classification, reading order, table of contents).
+3. **Change** the page, and in the same step every file that must agree with it (text catalogue, read-aloud wording, identifier lists, activity classification, reading order, table of contents), then rebuild every derived copy (Phase A, step 6).
 4. **Check by script.** Rerun the structural checks (B1) for the files touched.
 5. **Test in the browser.** Reload without cache. Rerun the checks from B2 to B4 that apply, at both widths. For an activity, submit a wrong and a right answer again.
 6. **Look.** Take new screenshots and view them beside the PDF page. Confirm the finding is gone and nothing nearby broke.
@@ -191,7 +197,7 @@ If the check fails, diagnose before changing anything else, then go round again.
 | Missing content | Restore it from the PDF, with new identifiers and text catalogue entries |
 | Broken characters, print leftovers | Correct the text in the page and in the text catalogue; check the read-aloud wording too |
 | Heading structure, missing names, invalid roles, table headers | Correct the markup; do not change what is shown |
-| Feedback in the wrong language or untrue | Correct it where the bundle allows; if the strings live in runtime files you may not edit, report it |
+| Feedback or interface text in the wrong language, missing or untrue | Correct or add the strings in the data file that holds them. If a string is hard-coded in compiled program code, report it |
 | Navigation or contents wrong | Correct the table of contents and reading order together with the manifest |
 | Several tasks on one screen that the reader cannot check together | Split into screens following the bundle's rules for adding pages, keeping them adjacent |
 
@@ -214,8 +220,9 @@ After the last fix:
 3. Rerun B4 on every activity you touched, and on a sample of those you did not, to catch side effects.
 4. Rerun the whole-book checks in B5.
 5. Run the bundle's hand-back checklist in full.
-6. Compare the final bundle with the baseline and confirm every difference is explained by an entry in the register. An unexplained difference is either reverted or documented.
-7. Confirm no working files, archives or reports were left inside the bundle.
+6. Rebuild every derived copy one last time, then test a sample of changed screens with the copies in place (nothing bypassed) to confirm the delivered bundle shows the fixes.
+7. Compare the final bundle with the baseline and confirm every difference is explained by an entry in the register. An unexplained difference is either reverted or documented.
+8. Confirm no working files, archives or reports were left inside the bundle.
 
 Anything this pass finds goes back through the fix loop. You are done when the pass is clean or every remaining item is recorded as unfixed with a reason.
 
@@ -223,7 +230,7 @@ Anything this pass finds goes back through the fix loop. You are done when the p
 
 ### 1. The fixed ADT
 
-The bundle, with all changes applied, still valid under its own editing rules and ready to re-import.
+The bundle, with all changes applied, correct as delivered: opened as it is, with no regeneration step, every screen shows the fixed content. It also stays valid for re-import under its own editing rules, apart from any derived data files listed in the report.
 
 ### 2. The report
 
@@ -236,7 +243,7 @@ One document, written for the person who will do the final check, delivered besi
    | Screen | PDF page | Issue found | Fix applied | Severity | Source (own audit or which validation output) | Files changed |
    | --- | --- | --- | --- | --- | --- | --- |
 
-4. **Issues found but not fixed.** Screen, issue, severity, why it could not be fixed (rule that blocks it, file that may not be edited, missing capability, three failed attempts), and what would fix it.
+4. **Issues found but not fixed.** Screen, issue, severity, why it could not be fixed (rule that blocks it, fault in compiled program code, missing capability, three failed attempts), and what would fix it.
 5. **Validation observations not acted on.** Each observation, its source, the decision (already resolved, appearance only, false positive, out of bounds) and the reason. Group identical ones.
 6. **Text that needs new audio.** Every text identifier that is new or whose wording changed.
 7. **Not checked.** What this process did not or could not verify: accuracy of the book's language if you are not fluent, real screen readers, real learners, behaviour inside a learning platform, and any check skipped for lack of a tool.
@@ -251,4 +258,5 @@ Write plainly. Every row must be understandable without opening the register.
 - Every finding is fixed and re-verified, or listed as not fixed with a reason.
 - The whole-book verification pass is clean.
 - The bundle passes its own hand-back checklist.
+- Every derived copy matches the real files, and the bundle shows the fixes when opened as delivered.
 - The report accounts for every difference between the baseline and the final bundle.
